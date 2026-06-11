@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { Button } from "@/components/ui/Button";
+import { LocaleSwitcher } from "@/components/layout/LocaleSwitcher";
 import { cn } from "@/lib/utils";
 import { images } from "@/lib/images";
 
@@ -28,6 +29,9 @@ const navItems = [
   { href: "/contact", key: "contact" },
 ] as const;
 
+const navLinkClass =
+  "whitespace-nowrap text-[13px] font-medium text-white/70 transition hover:text-brand-green-light xl:text-sm";
+
 export function Header() {
   const t = useTranslations("nav");
   const locale = useLocale();
@@ -35,7 +39,6 @@ export function Header() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
-  const switchLocale = locale === "fr" ? "en" : "fr";
   const isHome = pathname === "/";
 
   useEffect(() => {
@@ -69,26 +72,26 @@ export function Header() {
       >
         Skip to content
       </a>
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
-        <Link href="/" className="flex items-center gap-3" onClick={() => setOpen(false)}>
+      <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-2.5 sm:px-6 lg:gap-4 lg:px-6 lg:py-3 xl:px-8">
+        <Link href="/" className="flex shrink-0 items-center" onClick={() => setOpen(false)}>
           <Image
             src={images.logo}
             alt="MBAviation Africa"
             width={180}
             height={48}
-            className="h-9 w-auto md:h-11"
+            className="h-8 w-auto lg:h-9 xl:h-10"
             priority
           />
         </Link>
 
-        <nav className="hidden items-center gap-5 xl:flex" aria-label="Main">
+        <nav className="hidden min-w-0 flex-1 items-center justify-center gap-2.5 lg:flex xl:gap-4" aria-label="Main">
           {navItems.map((item) =>
             "children" in item && item.children ? (
-              <div key={item.key} className="group relative">
+              <div key={item.key} className="group relative shrink-0">
                 <Link
                   href={item.href}
                   className={cn(
-                    "text-sm font-medium text-white/70 transition hover:text-brand-green-light",
+                    navLinkClass,
                     pathname.startsWith(item.href) && "text-brand-green-light",
                   )}
                 >
@@ -113,7 +116,8 @@ export function Header() {
                 key={item.key}
                 href={item.href}
                 className={cn(
-                  "text-sm font-medium text-white/70 transition hover:text-brand-green-light",
+                  navLinkClass,
+                  "shrink-0",
                   (item.href === "/" ? pathname === "/" : pathname.startsWith(item.href)) &&
                     "text-brand-green-light",
                 )}
@@ -124,34 +128,31 @@ export function Header() {
           )}
         </nav>
 
-        <div className="hidden items-center gap-3 xl:flex">
-          <Link
-            href={pathname}
-            locale={switchLocale}
-            className="text-sm font-medium text-white/50 hover:text-brand-green-light"
-          >
-            {switchLocale.toUpperCase()}
-          </Link>
-          <Button href="/contact" variant="outline" className="px-5 py-2.5">
+        <div className="hidden shrink-0 items-center gap-2 lg:flex xl:gap-3">
+          <LocaleSwitcher />
+          <Button href="/contact" variant="outline" className="px-3.5 py-2 text-xs xl:px-5 xl:py-2.5 xl:text-sm">
             {t("cta")}
           </Button>
         </div>
 
-        <button
-          type="button"
-          className="inline-flex flex-col gap-1.5 p-2 xl:hidden"
-          aria-label="Menu"
-          aria-expanded={open}
-          onClick={() => setOpen(!open)}
-        >
-          <span className={cn("block h-0.5 w-6 bg-white transition", open && "translate-y-2 rotate-45")} />
-          <span className={cn("block h-0.5 w-6 bg-white transition", open && "opacity-0")} />
-          <span className={cn("block h-0.5 w-6 bg-white transition", open && "-translate-y-2 -rotate-45")} />
-        </button>
+        <div className="ml-auto flex items-center gap-2 lg:hidden">
+          <LocaleSwitcher />
+          <button
+            type="button"
+            className="inline-flex flex-col gap-1.5 p-2"
+            aria-label={locale === "fr" ? "Menu" : "Menu"}
+            aria-expanded={open}
+            onClick={() => setOpen(!open)}
+          >
+            <span className={cn("block h-0.5 w-6 bg-white transition", open && "translate-y-2 rotate-45")} />
+            <span className={cn("block h-0.5 w-6 bg-white transition", open && "opacity-0")} />
+            <span className={cn("block h-0.5 w-6 bg-white transition", open && "-translate-y-2 -rotate-45")} />
+          </button>
+        </div>
       </div>
 
       {open && (
-        <div className="max-h-[calc(100svh-4rem)] overflow-y-auto border-t border-white/5 bg-navy/98 px-4 py-4 backdrop-blur-md xl:hidden">
+        <div className="max-h-[calc(100svh-4rem)] overflow-y-auto border-t border-white/5 bg-navy/98 px-4 py-4 backdrop-blur-md lg:hidden">
           <nav className="flex flex-col gap-1" aria-label="Mobile">
             {navItems.map((item) =>
               "children" in item && item.children ? (
@@ -188,15 +189,7 @@ export function Header() {
                 </Link>
               ),
             )}
-            <Link
-              href={pathname}
-              locale={switchLocale}
-              className="px-3 py-2 text-sm font-medium text-brand-green-light"
-              onClick={() => setOpen(false)}
-            >
-              {switchLocale.toUpperCase()}
-            </Link>
-            <Button href="/contact" className="mt-2 w-full">
+            <Button href="/contact" className="mt-3 w-full">
               {t("cta")}
             </Button>
           </nav>
