@@ -25,6 +25,18 @@ export async function generateMetadata({
       template: `%s | ${t("siteName")}`,
     },
     description: t("defaultDescription"),
+    openGraph: {
+      title: t("siteName"),
+      description: t("defaultDescription"),
+      siteName: t("siteName"),
+      locale: locale === "fr" ? "fr_FR" : "en_US",
+      type: "website",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: t("siteName"),
+      description: t("defaultDescription"),
+    },
   };
 }
 
