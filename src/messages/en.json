@@ -1,0 +1,3175 @@
+{
+  "meta": {
+    "siteName": "MBAviation Africa",
+    "defaultDescription": "Training, Amadeus solutions, operations and digital certification for African aviation."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "expertise": "Expertise",
+    "training": "Training",
+    "solutions": "Solutions",
+    "news": "News",
+    "contact": "Contact & presence",
+    "cta": "Talk to an expert",
+    "aboutSub": {
+      "who": "Who we are",
+      "mission": "Our mission",
+      "vision": "Our vision",
+      "link": "Link with MBAviation",
+      "approach": "Our approach in Africa"
+    }
+  },
+  "footer": {
+    "tagline": "Connecting African Aviation to Global Standards.",
+    "description": "Expertise at the service of African aviation. Train, equip, certify and connect for high-performing, sustainable operations.",
+    "expertise": "Expertise",
+    "training": "Training",
+    "solutions": "Solutions",
+    "legal": "Legal notice",
+    "privacy": "Privacy policy",
+    "copyright": "© {year} MBAviation Africa. All rights reserved.",
+    "parent": "African entity of MBAviation.",
+    "follow": "Follow us",
+    "quickLinks": "Quick links",
+    "solutionsTitle": "Our solutions",
+    "contactTitle": "Contact",
+    "address": "Africa — contact@mbaviation.africa"
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "discoverSolutions": "Discover our solutions",
+    "contactUs": "Contact us",
+    "viewAll": "View all",
+    "backTo": "Back to {page}",
+    "requestQuote": "Request a quote"
+  },
+  "home": {
+    "hero": {
+      "titleLine1": "Connecting African aviation to",
+      "titleHighlight": "international standards.",
+      "subtitle": "MBAviation Africa supports African aviation stakeholders in training, Amadeus solutions, airport operations, digitalization and secure skills certification.",
+      "features": {
+        "expertise": {
+          "title": "International expertise",
+          "desc": "MBAviation standards and know-how adapted to African realities."
+        },
+        "amadeus": {
+          "title": "Amadeus & Altéa solutions",
+          "desc": "Deployment, training and optimization of Amadeus solutions."
+        },
+        "certification": {
+          "title": "Digital certification",
+          "desc": "Secure, verifiable and traceable certificates."
+        },
+        "partners": {
+          "title": "Partners across Africa",
+          "desc": "A continental network at the service of your aviation projects."
+        }
+      }
+    },
+    "about": {
+      "label": "About us",
+      "title": "MBAviation expertise at the service of African aviation.",
+      "text1": "MBAviation Africa is the African entity of MBAviation dedicated to developing skills, digital solutions and aviation operations across the continent.",
+      "text2": "We support airlines, airports, handlers and institutions in building capabilities and operational transformation."
+    },
+    "expertise": {
+      "label": "Our expertise",
+      "title": "Complete solutions for African aviation",
+      "intro": "MBAviation Africa brings MBAviation expertise and innovation to the heart of the continent with reliable, high-performance solutions adapted to African realities.",
+      "items": {
+        "training": {
+          "title": "Aviation training",
+          "desc": "Certified and tailored programs to develop talent and raise standards."
+        },
+        "amadeus": {
+          "title": "Amadeus & Altéa solutions",
+          "desc": "Implementation, integration and optimization of Amadeus and Altéa."
+        },
+        "operations": {
+          "title": "Airport operations",
+          "desc": "Modernize operations, improve passenger experience and strengthen resilience."
+        },
+        "certification": {
+          "title": "Digital certification",
+          "desc": "Secure solutions to simplify, accelerate and ensure compliance."
+        },
+        "token": {
+          "title": "Certificate tokenization",
+          "desc": "Unforgeable and verifiable certificates to fight document fraud."
+        }
+      }
+    },
+    "audience": {
+      "label": "For whom?",
+      "title": "Solutions tailored",
+      "titleHighlight": "to every ecosystem stakeholder",
+      "intro": "From airlines to institutions, MBAviation Africa delivers tailored responses for every link in the aviation chain.",
+      "items": {
+        "airline": {
+          "title": "Airlines",
+          "desc": "Training, Amadeus and operational optimization."
+        },
+        "airport": {
+          "title": "Airports",
+          "desc": "Process modernization and skills development."
+        },
+        "handler": {
+          "title": "Ground handlers",
+          "desc": "BRS, turnaround and operational excellence."
+        },
+        "school": {
+          "title": "Training centers",
+          "desc": "Certified programs and capacity building."
+        },
+        "institution": {
+          "title": "Institutions & authorities",
+          "desc": "Compliance, certification and digital transformation."
+        }
+      }
+    },
+    "zones": {
+      "label": "Areas of operation",
+      "title": "A presence designed for",
+      "titleHighlight": "all of Africa",
+      "text1": "MBAviation Africa deploys its expertise across the continent to strengthen skills, optimize operations and sustainably support aviation stakeholders.",
+      "text2": "A strategic intervention network close to local needs, for concrete and measurable impact.",
+      "cta": "Explore our footprint",
+      "nodes": {
+        "airline": "Airlines",
+        "airport": "Airports",
+        "handler": "Ground handlers",
+        "school": "Training centers",
+        "institution": "Institutions & authorities"
+      }
+    },
+    "cases": {
+      "label": "Use cases & achievements",
+      "title": "Concrete results for African aviation",
+      "intro": "We transform MBAviation expertise into measurable results: training, digitalization and operational optimization.",
+      "viewCase": "View use case",
+      "cta": "Discover more achievements",
+      "kpis": {
+        "clients": {
+          "value": "+50",
+          "label": "Clients supported"
+        },
+        "countries": {
+          "value": "+10",
+          "label": "Countries covered"
+        },
+        "projects": {
+          "value": "+80",
+          "label": "Projects delivered"
+        },
+        "impact": {
+          "value": "100%",
+          "label": "Measurable impact"
+        }
+      },
+      "items": {
+        "altea": {
+          "title": "Altéa CM & FM program",
+          "desc": "Deployment and optimization of Altéa modules for African airlines."
+        },
+        "brs": {
+          "title": "BRS & baggage optimization",
+          "desc": "Process improvement and reduced baggage mishandling at turnaround."
+        },
+        "certification": {
+          "title": "Digital skills certification",
+          "desc": "Implementation of digital certification pathways for compliance."
+        },
+        "token": {
+          "title": "Certificate tokenization",
+          "desc": "Blockchain-secured certificates to fight fraud."
+        }
+      }
+    },
+    "news": {
+      "label": "News & insights",
+      "titleLine1": "On the ground,",
+      "titleHighlight": "aviation is evolving.",
+      "titleLine2": "And we're telling you about it.",
+      "intro": "Sector monitoring, feedback, innovations and best practices: our content deciphers the key challenges of African aviation and helps you stay ahead.",
+      "readMore": "Read more",
+      "readFull": "Read full article",
+      "viewAll": "View all news",
+      "featured": {
+        "badge": "Featured",
+        "category": "Digital certification & tokenization",
+        "title": "In Banjul, MBAviation delivers digital training certificates to Gambia International Airlines",
+        "desc": "At Banjul airport (The Gambia), MBAviation issued digital training certificates to Gambia International Airlines (GIA) staff who completed Altéa Customer Management and Flight Management modules.",
+        "date": "May 22, 2025",
+        "readTime": "8 min read"
+      },
+      "items": {
+        "formation": {
+          "category": "Training",
+          "title": "Developing aviation talent in Africa",
+          "desc": "Custom pathways for agents, supervisors and trainers — from refresh training to digital certification."
+        },
+        "amadeus": {
+          "category": "Solutions",
+          "title": "Amadeus solutions: supporting users",
+          "desc": "Integration, onboarding and skills development across passenger, flight and baggage environments."
+        },
+        "brs": {
+          "category": "Baggage",
+          "title": "BRS & baggage traceability: reliability and customer experience",
+          "desc": "Master reconciliation, reduce incidents and build passenger trust with robust processes."
+        },
+        "certification": {
+          "category": "Digital & compliance",
+          "title": "Digital certification and secure certificates",
+          "desc": "Secure, verifiable certificates ready for demanding document governance."
+        }
+      }
+    },
+    "ctaBanner": {
+      "title": "Do you have an aviation project in Africa?",
+      "subtitle": "Let's discuss your needs in training, Amadeus solutions, airport operations, digital certification and tokenized certificates.",
+      "button": "Let's talk about your project",
+      "features": {
+        "training": "Training and skills development",
+        "amadeus": "Amadeus solutions & integration",
+        "operations": "Airport operations",
+        "certification": "Digital certification & certificates"
+      }
+    }
+  },
+  "contact": {
+    "name": "Name",
+    "namePlaceholder": "Your full name",
+    "organization": "Organization",
+    "organizationPlaceholder": "Your company or institution",
+    "country": "Country",
+    "email": "Email",
+    "emailPlaceholder": "you@email.com",
+    "requestType": "Request type",
+    "message": "Message",
+    "messagePlaceholder": "Describe your project or needs…",
+    "submit": "Send my request",
+    "success": "Thank you for your message. The MBAviation Africa team will get back to you shortly.",
+    "privacyNote": "Your data is processed with confidentiality and security.",
+    "error": "An error occurred. Please try again.",
+    "countries": {
+      "senegal": "Senegal",
+      "coteIvoire": "Côte d'Ivoire",
+      "cameroon": "Cameroon",
+      "gabon": "Gabon",
+      "ghana": "Ghana",
+      "nigeria": "Nigeria",
+      "kenya": "Kenya",
+      "ethiopia": "Ethiopia",
+      "southAfrica": "South Africa",
+      "morocco": "Morocco",
+      "tunisia": "Tunisia",
+      "gambia": "The Gambia",
+      "other": "Other country"
+    },
+    "types": {
+      "training": "Training request",
+      "amadeus": "Amadeus solutions",
+      "brs": "BRS / baggage operations",
+      "certification": "Digital certification",
+      "tokenization": "Tokenization",
+      "partnership": "Partnership",
+      "institutional": "Institutional request",
+      "support": "Operational support",
+      "other": "Other request"
+    }
+  },
+  "contactPage": {
+    "metaTitle": "Contact & Presence",
+    "hero": {
+      "label": "African presence",
+      "titleLine1": "Present across Africa,",
+      "titleHighlight": "close to your ambitions.",
+      "subtitle": "MBAviation Africa deploys pan-African expertise close to aviation stakeholders: airlines, airports, ground handlers and institutions.",
+      "features": {
+        "panAfrican": "Pan-African presence",
+        "localPartners": "Local partners",
+        "adaptedSolutions": "Solutions adapted to each market",
+        "responsiveness": "Responsiveness and field proximity"
+      }
+    },
+    "regions": {
+      "label": "Our presence",
+      "title": "Our presence by region",
+      "items": {
+        "west": {
+          "title": "West Africa",
+          "desc": "Senegal, Gambia, Côte d'Ivoire, Ghana, Nigeria — training, Amadeus and digital certification."
+        },
+        "central": {
+          "title": "Central Africa",
+          "desc": "Cameroon, Gabon, Congo — operational support and skills development."
+        },
+        "east": {
+          "title": "East Africa",
+          "desc": "Kenya, Ethiopia, Tanzania — solution deployment and program structuring."
+        },
+        "south": {
+          "title": "Southern Africa",
+          "desc": "South Africa and neighboring countries — international expertise adapted to local standards."
+        }
+      }
+    },
+    "help": {
+      "label": "Our services",
+      "title": "How can we help you?",
+      "items": {
+        "training": {
+          "title": "Training request",
+          "desc": "Altéa, BRS, airport operations and custom pathways."
+        },
+        "amadeus": {
+          "title": "Amadeus solutions",
+          "desc": "Integration, deployment and Altéa CM/FM user training."
+        },
+        "certification": {
+          "title": "Digital certification",
+          "desc": "Secure, verifiable and tokenized certificates for your teams."
+        },
+        "partnership": {
+          "title": "Partnership",
+          "desc": "Institutional cooperation, joint programs and knowledge transfer."
+        }
+      }
+    },
+    "form": {
+      "label": "Contact us",
+      "title": "Let's talk about your project",
+      "subtitle": "Fill in the form — we respond within 48 business hours."
+    },
+    "cta": {
+      "titleLine1": "Together, let's make",
+      "titleHighlight": "African aviation take off.",
+      "subtitle": "Contact our experts and build solutions tailored to your ambitions.",
+      "button": "Talk to an expert"
+    }
+  },
+  "aboutPage": {
+    "metaTitle": "About MBAviation Africa",
+    "hero": {
+      "label": "About us",
+      "title": "About MBAviation Africa",
+      "subtitle": "MBAviation Africa extends MBAviation expertise across the continent: training, Amadeus solutions, airport operations, baggage, digital certification and tokenized certificates.",
+      "features": {
+        "globalStandards": {
+          "title": "African presence, global standards",
+          "desc": "Operational excellence aligned with international requirements."
+        },
+        "localExpertise": {
+          "title": "Local insight, international expertise",
+          "desc": "Field understanding combined with proven group methodologies."
+        },
+        "operationalImpact": {
+          "title": "Operational impact, measurable results",
+          "desc": "Concrete deployments with visible performance gains."
+        }
+      }
+    },
+    "whoWeAre": {
+      "label": "Who we are",
+      "title": "Delivering expertise that moves Africa forward.",
+      "text1": "MBAviation Africa is the African branch of MBAviation, bringing world-class aviation solutions to airlines, airports, ground handlers and institutions across the continent.",
+      "text2": "Our approach combines industry expertise, local understanding and digital innovation for lasting results in the field.",
+      "cta": "Discover our expertise"
+    },
+    "purpose": {
+      "label": "Our purpose",
+      "title": "Our Mission, Vision & Values",
+      "intro": "Our mission, vision and values define who we are, guide every decision we make and inspire the expertise we deliver across the aviation value chain.",
+      "mission": {
+        "title": "Our mission",
+        "desc": "Empower aviation stakeholders and organizations across Africa with innovative, reliable and future-ready solutions that drive growth, efficiency and sustainable progress."
+      },
+      "vision": {
+        "title": "Our vision",
+        "desc": "To be the leading aviation partner in Africa, recognized for building capability, enabling digital transformation and shaping the continent's aviation growth."
+      },
+      "values": {
+        "title": "Our values",
+        "items": {
+          "excellence": "Operational excellence",
+          "local": "Local understanding",
+          "innovation": "Digital innovation",
+          "transfer": "Skills transfer"
+        }
+      }
+    },
+    "backed": {
+      "label": "Backed by MBAviation",
+      "titleLine1": "Backed by",
+      "titleHighlight": "MBAviation.",
+      "desc": "MBAviation Africa is proudly part of MBAviation Group, with a strong operational and strategic link to MBAviation France. This connection brings together international best practices and local insight to deliver world-class aviation solutions across Africa.",
+      "items": {
+        "sharedStandards": {
+          "title": "Shared standards",
+          "desc": "Aligned processes and quality frameworks ensure consistency across every operation."
+        },
+        "sharedExpertise": {
+          "title": "Shared expertise",
+          "desc": "Access to global knowledge, tools and proven methodologies across the group."
+        },
+        "localDelivery": {
+          "title": "Local delivery",
+          "desc": "On-the-ground teams in Africa delivering solutions tailored to local needs."
+        },
+        "globalReach": {
+          "title": "Global reach",
+          "desc": "A network that connects Africa to international opportunities and aviation markets."
+        }
+      }
+    },
+    "deliver": {
+      "label": "What we deliver in Africa",
+      "title": "End-to-end solutions across the aviation value chain",
+      "items": {
+        "training": {
+          "title": "Aviation training",
+          "desc": "Certified programs and custom pathways for agents, supervisors and trainers."
+        },
+        "amadeus": {
+          "title": "Amadeus & Altéa solutions",
+          "desc": "Integration, deployment and Altéa CM/FM skills development."
+        },
+        "brs": {
+          "title": "BRS & baggage operations",
+          "desc": "Reconciliation, traceability and baggage process optimization."
+        },
+        "operations": {
+          "title": "Airport operations",
+          "desc": "Ground operations modernization and improved passenger experience."
+        },
+        "certification": {
+          "title": "Digital certification",
+          "desc": "Secure, verifiable certificates meeting regulatory requirements."
+        },
+        "token": {
+          "title": "Tokenization",
+          "desc": "Unforgeable and verifiable certificates via blockchain."
+        }
+      }
+    },
+    "footprint": {
+      "label": "Our footprint",
+      "title": "Across Africa. Close to you.",
+      "intro": "We operate across key regions to serve our clients where they need us most, with local expertise and global aviation insight.",
+      "learnMore": "Learn more",
+      "features": {
+        "regional": {
+          "title": "Deep regional understanding",
+          "desc": "Local teams with on-the-ground insight."
+        },
+        "panAfrican": {
+          "title": "Pan-African reach",
+          "desc": "Connected across the continent."
+        },
+        "partnerships": {
+          "title": "Trusted partnerships",
+          "desc": "Stronger together for African aviation."
+        },
+        "agile": {
+          "title": "Agile & responsive",
+          "desc": "Close to you, ready when you need us."
+        }
+      },
+      "regions": {
+        "west": {
+          "title": "West Africa",
+          "desc": "Serving a dynamic region with growing connectivity and aviation demand."
+        },
+        "central": {
+          "title": "Central Africa",
+          "desc": "Delivering tailored solutions for a region rich in potential and strategic importance."
+        },
+        "francophone": {
+          "title": "Francophone Africa",
+          "desc": "Supporting French-speaking markets with strong local presence and deep sector knowledge."
+        },
+        "anglophone": {
+          "title": "Anglophone Africa",
+          "desc": "Empowering English-speaking economies through practical and data-driven solutions."
+        }
+      }
+    },
+    "cta": {
+      "title": "Let's shape the future of African aviation together.",
+      "subtitle": "Connect with our experts to discuss how MBAviation Africa can support your growth and goals.",
+      "button": "Contact us"
+    }
+  },
+  "expertisePage": {
+    "metaTitle": "Our expertise — MBAviation Africa",
+    "hero": {
+      "label": "Our expertise",
+      "title": "Expertise at the service of African aviation",
+      "subtitle": "MBAviation Africa supports aeronautical stakeholders across Africa with tailored, innovative solutions aligned with international standards.",
+      "features": {
+        "localApproach": "Local and personalised approach",
+        "globalExpertise": "International expertise, local impact",
+        "lastingResults": "Concrete and lasting results"
+      }
+    },
+    "domains": {
+      "label": "Our areas of expertise",
+      "title": "Comprehensive expertise covering the entire aeronautical value chain",
+      "discover": "Discover",
+      "items": {
+        "operations": {
+          "title": "Airport operations",
+          "desc": "Ground operations modernisation, passenger flow optimisation and improved traveller experience."
+        },
+        "brs": {
+          "title": "Baggage management (BRS)",
+          "desc": "Baggage reconciliation, real-time traceability and reduced losses and delays."
+        },
+        "certification": {
+          "title": "Digital certification",
+          "desc": "Secure, verifiable credentials compliant with international regulatory requirements."
+        },
+        "training": {
+          "title": "Training & skills development",
+          "desc": "Certified programmes and tailored pathways for agents, supervisors and trainers."
+        },
+        "consulting": {
+          "title": "Consulting & strategy",
+          "desc": "Strategic and operational support to structure growth and performance."
+        },
+        "technology": {
+          "title": "Technology solutions",
+          "desc": "Amadeus integration, Altéa deployment and digital solutions for the aviation value chain."
+        }
+      }
+    },
+    "approach": {
+      "label": "Our approach",
+      "title": "A proven methodology for lasting results",
+      "desc": "We combine on-the-ground understanding, international expertise and innovation to deploy solutions that stand the test of time.",
+      "cta": "Discover our approach",
+      "steps": {
+        "understand": {
+          "title": "Understand",
+          "desc": "In-depth analysis of your challenges, constraints and operational goals."
+        },
+        "design": {
+          "title": "Design",
+          "desc": "Co-building solutions adapted to your context and ambitions."
+        },
+        "deploy": {
+          "title": "Deploy",
+          "desc": "On-the-ground implementation with skills transfer and support."
+        },
+        "optimize": {
+          "title": "Optimise",
+          "desc": "Results measurement, continuous adjustments and performance improvement."
+        }
+      }
+    },
+    "why": {
+      "label": "Why choose us?",
+      "title": "A trusted partner in Africa",
+      "items": {
+        "expertise": {
+          "title": "Recognised expertise",
+          "desc": "Aviation specialists with proven international experience."
+        },
+        "field": {
+          "title": "On-the-ground understanding",
+          "desc": "Deep knowledge of African realities and local challenges."
+        },
+        "custom": {
+          "title": "Tailored solutions",
+          "desc": "Responses adapted to your constraints, not generic products."
+        },
+        "impact": {
+          "title": "Measurable impact",
+          "desc": "Clear indicators to track operational gains and value created."
+        },
+        "commitment": {
+          "title": "Committed by your side",
+          "desc": "A long-term partnership, present at every stage of your transformation."
+        }
+      }
+    },
+    "useCases": {
+      "label": "Use cases",
+      "title": "Concrete projects, real impact",
+      "intro": "Discover how we support African aeronautical stakeholders on high-impact operational projects.",
+      "viewAll": "View our use cases",
+      "viewCase": "View case",
+      "items": {
+        "brs": {
+          "tag": "BRS",
+          "title": "BRS system implementation"
+        },
+        "airport": {
+          "tag": "Airport",
+          "title": "Airport operations optimisation"
+        },
+        "certification": {
+          "tag": "Certification",
+          "title": "Certificate digitalisation"
+        },
+        "training": {
+          "tag": "Training",
+          "title": "Skills development"
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to turn your challenges into opportunities?",
+      "subtitle": "Contact our experts to discuss your challenges and build solutions tailored to your ambitions together.",
+      "button": "Talk to an expert"
+    }
+  },
+  "trainingPage": {
+    "metaTitle": "Our training programs — MBAviation Africa",
+    "hero": {
+      "label": "Training",
+      "title": "Aviation training adapted to African realities",
+      "subtitle": "A training catalogue designed for operational teams, supervisors and trainers — Altéa, Amadeus, BRS and airport operations.",
+      "features": {
+        "certified": "Certified programmes and skills assessment",
+        "tailored": "Tailored pathways based on your challenges",
+        "fieldImpact": "Measurable operational impact on the ground"
+      }
+    },
+    "catalog": {
+      "label": "Our catalogue",
+      "title": "Flagship training for your teams",
+      "intro": "Targeted pathways on essential aviation tools and processes: passengers, flights, baggage and Amadeus environments.",
+      "discover": "Discover",
+      "items": {
+        "alteaCM": {
+          "title": "Altéa Customer Management",
+          "desc": "Master passenger processes, check-in and boarding for ground agents and operations teams."
+        },
+        "alteaFM": {
+          "title": "Altéa Flight Management",
+          "desc": "Training on flight processes, operational coordination and dispatch to strengthen field mastery."
+        },
+        "brs": {
+          "title": "Baggage Reconciliation System",
+          "desc": "Master BRS processes, baggage reconciliation, traceability and operational compliance."
+        },
+        "amadeusUser": {
+          "title": "Amadeus Solutions User Training",
+          "desc": "User training for Amadeus and Altéa environments for passenger, flight and baggage operations."
+        }
+      }
+    },
+    "formats": {
+      "label": "Training formats",
+      "title": "Formats adapted to your constraints",
+      "intro": "On-site, remote or hybrid — we adapt the format to your teams, sites and operational goals.",
+      "items": {
+        "onsite": {
+          "title": "On-site",
+          "desc": "Training at your location, close to your operations and teams."
+        },
+        "remote": {
+          "title": "Remote",
+          "desc": "Remote sessions for distributed teams or quick upskilling."
+        },
+        "hybrid": {
+          "title": "Hybrid",
+          "desc": "Combination of on-site and remote to optimise time and costs."
+        },
+        "custom": {
+          "title": "Tailored",
+          "desc": "Programmes fully adapted to your processes, tools and skill levels."
+        }
+      }
+    },
+    "method": {
+      "label": "Our method",
+      "title": "Results-oriented pedagogy",
+      "desc": "From needs analysis to skills certification, our approach ensures concrete and lasting skills transfer.",
+      "cta": "Discover our training expertise",
+      "steps": {
+        "assess": {
+          "title": "Assess",
+          "desc": "Diagnosis of skills, processes and operational objectives."
+        },
+        "design": {
+          "title": "Design",
+          "desc": "Co-building the learning pathway and adapted materials."
+        },
+        "deliver": {
+          "title": "Deliver",
+          "desc": "Led by expert trainers, practical cases and hands-on exercises."
+        },
+        "certify": {
+          "title": "Certify",
+          "desc": "Skills assessment and digital certification of competencies."
+        }
+      }
+    },
+    "why": {
+      "label": "Why our training?",
+      "title": "Train to perform on the ground",
+      "items": {
+        "expertise": {
+          "title": "Expert trainers",
+          "desc": "Aviation professionals with recognised international experience."
+        },
+        "local": {
+          "title": "African context",
+          "desc": "Content and examples adapted to continental realities."
+        },
+        "practical": {
+          "title": "Practical approach",
+          "desc": "Concrete cases, field exercises and operational tools."
+        },
+        "certification": {
+          "title": "Digital certification",
+          "desc": "Secure and verifiable credentials for your teams."
+        },
+        "support": {
+          "title": "Ongoing support",
+          "desc": "Post-training follow-up and operational support when needed."
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to upskill your teams?",
+      "subtitle": "Contact our experts to build a training programme adapted to your operational challenges.",
+      "button": "Request a training quote"
+    }
+  },
+  "solutionsPage": {
+    "metaTitle": "Our solutions — MBAviation Africa",
+    "hero": {
+      "label": "Solutions",
+      "title": "Solutions adapted to every aviation ecosystem stakeholder",
+      "subtitle": "Airlines, airports, ground handlers, institutions and training centers — MBAviation Africa deploys end-to-end solutions to accelerate operational performance in Africa.",
+      "features": {
+        "endToEnd": "End-to-end solutions across the value chain",
+        "localAdaptation": "Adapted to African realities",
+        "measurable": "Measurable operational impact"
+      }
+    },
+    "profiles": {
+      "label": "You are",
+      "title": "Solutions for every profile",
+      "intro": "Whether you are an airline, airport, ground handler, institution or training center, we adapt our support to your specific challenges.",
+      "discover": "Discover",
+      "items": {
+        "airlines": {
+          "title": "Airlines",
+          "desc": "Skills development, operational tools and digital certification for your operational teams.",
+          "services": {
+            "s1": "Altéa CM/FM and Amadeus training",
+            "s2": "Operational support and skills assessment",
+            "s3": "Secure digital certification"
+          }
+        },
+        "airports": {
+          "title": "Airports",
+          "desc": "Strengthening operational skills and structuring tailored training programmes.",
+          "services": {
+            "s1": "Airport operations training",
+            "s2": "Turnaround and baggage processes",
+            "s3": "Training digitalisation"
+          }
+        },
+        "handlers": {
+          "title": "Ground handlers",
+          "desc": "Training for agents, supervisors and teams on passenger, flight and baggage processes.",
+          "services": {
+            "s1": "Passenger Handling & Baggage Operations",
+            "s2": "BRS, Altéa CM and Altéa FM",
+            "s3": "Supervisor training and field assessment"
+          }
+        },
+        "institutions": {
+          "title": "Institutions & authorities",
+          "desc": "Compliance, digital certification and skills governance for institutional aviation stakeholders.",
+          "services": {
+            "s1": "Digital certification and traceability",
+            "s2": "Skills framework structuring",
+            "s3": "Regulatory compliance and audit"
+          }
+        },
+        "trainingCenters": {
+          "title": "Training centers",
+          "desc": "Co-building certified programmes, trainer development and pedagogical deployment.",
+          "services": {
+            "s1": "Tailored certified programmes",
+            "s2": "Train-the-trainer (ToT)",
+            "s3": "Training materials and assessment"
+          }
+        }
+      }
+    },
+    "capabilities": {
+      "label": "What we deploy",
+      "title": "A complete aviation services ecosystem",
+      "intro": "Training, technology, operations and certification — all MBAviation Africa expertise at your service.",
+      "items": {
+        "training": {
+          "title": "Aviation training",
+          "desc": "Certified programmes and tailored pathways for all operational teams."
+        },
+        "amadeus": {
+          "title": "Amadeus & Altéa solutions",
+          "desc": "Integration, deployment and upskilling on Amadeus environments."
+        },
+        "brs": {
+          "title": "BRS & baggage operations",
+          "desc": "Reconciliation, traceability and baggage process optimisation."
+        },
+        "operations": {
+          "title": "Airport operations",
+          "desc": "Ground operations modernisation and improved passenger experience."
+        },
+        "certification": {
+          "title": "Digital certification",
+          "desc": "Secure, verifiable credentials compliant with regulatory requirements."
+        },
+        "consulting": {
+          "title": "Consulting & strategy",
+          "desc": "Strategic support to structure growth and performance."
+        }
+      }
+    },
+    "why": {
+      "label": "Why choose us?",
+      "title": "A trusted partner in Africa",
+      "items": {
+        "expertise": {
+          "title": "Recognised expertise",
+          "desc": "Aviation specialists with proven international experience."
+        },
+        "field": {
+          "title": "On-the-ground understanding",
+          "desc": "Deep knowledge of African realities and local challenges."
+        },
+        "custom": {
+          "title": "Tailored solutions",
+          "desc": "Responses adapted to your constraints, not generic products."
+        },
+        "impact": {
+          "title": "Measurable impact",
+          "desc": "Clear indicators to track operational gains."
+        },
+        "commitment": {
+          "title": "Committed by your side",
+          "desc": "A long-term partnership, present at every stage."
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to accelerate your aviation operations?",
+      "subtitle": "Training, Amadeus, BRS or digital certification — let's discuss your project and build the right solution.",
+      "button": "Talk to an expert"
+    }
+  },
+  "hub": {
+    "aboutLabel": "About",
+    "aboutTitle": "About MBAviation Africa",
+    "aboutIntro": "The African branch of MBAviation, dedicated to aviation operational excellence across the continent.",
+    "expertiseLabel": "Expertise",
+    "expertiseTitle": "Our expertise",
+    "expertiseIntro": "Comprehensive aviation expertise adapted to African realities and aligned with international standards.",
+    "trainingLabel": "Training",
+    "trainingTitle": "Our training programs",
+    "trainingIntro": "An aviation training catalogue designed for operational teams, supervisors and trainers.",
+    "solutionsLabel": "Solutions",
+    "solutionsTitle": "Our solutions",
+    "solutionsIntro": "Solutions tailored to each stakeholder in the African aviation ecosystem."
+  },
+  "pages": {
+    "aboutLabel": "About",
+    "expertiseLabel": "Expertise",
+    "trainingLabel": "Training",
+    "solutionsLabel": "Solutions",
+    "contactLabel": "Contact",
+    "services": "Our services",
+    "contact": "Contact us",
+    "requestQuote": "Request a quote",
+    "ctaTitle": "Ready to accelerate your aviation operations?",
+    "ctaSubtitle": "Training, Amadeus, BRS or digital certification — let's discuss your project.",
+    "ctaButton": "Get in touch",
+    "features": {
+      "training": "Custom aviation training",
+      "amadeus": "Amadeus integration & support",
+      "operations": "BRS & baggage operations",
+      "certification": "Secure digital certification"
+    }
+  },
+  "news": {
+    "label": "News",
+    "title": "Our news",
+    "intro": "Training, Amadeus deployments, baggage operations and digital certification — the latest from MBAviation Africa.",
+    "readMore": "Read more"
+  },
+  "newsPage": {
+    "metaTitle": "Use cases & News",
+    "hero": {
+      "titleLine1": "Use cases &",
+      "titleHighlight": "News",
+      "subtitle": "Feedback, innovations and best practices: discover how MBAviation Africa is transforming aviation across the continent."
+    },
+    "featured": {
+      "badge": "Featured",
+      "category": "Use case",
+      "title": "Ground operations modernization for an African airline",
+      "desc": "Full support on passenger, flight and baggage processes: team training, Amadeus deployment and turnaround procedure optimization for better punctuality and reliability.",
+      "cta": "Discover the full case",
+      "stats": {
+        "punctuality": {
+          "value": "+18%",
+          "label": "Punctuality"
+        },
+        "processing": {
+          "value": "-22%",
+          "label": "Processing time"
+        },
+        "compliance": {
+          "value": "100%",
+          "label": "Enhanced compliance"
+        },
+        "teams": {
+          "value": "+120",
+          "label": "Teams upskilled"
+        }
+      }
+    },
+    "cases": {
+      "category": "Use case",
+      "items": {
+        "amadeus": {
+          "title": "Amadeus support",
+          "desc": "Integration, training and skills development on Altéa CM/FM for African airlines."
+        },
+        "baggage": {
+          "title": "Baggage operations training",
+          "desc": "BRS, reconciliation and traceability to reduce incidents and build passenger trust."
+        },
+        "certification": {
+          "title": "Digital certification",
+          "desc": "Secure, verifiable certificates ready for demanding document governance."
+        },
+        "programs": {
+          "title": "Program structuring",
+          "desc": "Custom training pathways for agents, supervisors and trainers."
+        }
+      }
+    },
+    "insights": {
+      "label": "News & insights",
+      "title": "Monitoring, analysis and field feedback",
+      "viewAll": "View all news",
+      "items": {
+        "smartAirports": {
+          "tag": "Insight",
+          "date": "May 21, 2025",
+          "title": "Towards smart airports in Africa",
+          "desc": "Sensors, data and digital processes: how African airports are modernizing ground operations."
+        },
+        "talent": {
+          "tag": "Training",
+          "date": "May 18, 2025",
+          "title": "Developing aviation talent in Africa",
+          "desc": "Custom pathways for agents, supervisors and trainers — from refresh training to digital certification."
+        },
+        "digitalization": {
+          "tag": "Innovation",
+          "date": "May 15, 2025",
+          "title": "Digitalization as a performance lever",
+          "desc": "From baggage traceability to tokenized certificates: concrete levers for digital transformation."
+        },
+        "cooperation": {
+          "tag": "Africa",
+          "date": "May 10, 2025",
+          "title": "African cooperation and knowledge transfer",
+          "desc": "Lasting partnerships, international expertise and local adaptation: our field approach."
+        },
+        "banjul": {
+          "tag": "Certification",
+          "date": "May 22, 2025",
+          "title": "Digital certificates delivered in Banjul",
+          "desc": "MBAviation and Kepler Aviation issue blockchain certificates to Gambia International Airlines."
+        }
+      }
+    },
+    "newsletter": {
+      "titleLine1": "Stay informed.",
+      "titleHighlight": "Stay ahead.",
+      "subtitle": "Receive our news, insights and invitations to aviation events in Africa.",
+      "placeholder": "Your email address",
+      "submit": "Subscribe",
+      "success": "Thank you! You are subscribed to our newsletter."
+    }
+  },
+  "aboutSubPages": {
+    "nav": {
+      "title": "About navigation",
+      "back": "Back to About"
+    },
+    "qui-sommes-nous": {
+      "metaTitle": "Who we are — MBAviation Africa",
+      "hero": {
+        "label": "About",
+        "title": "Who we are",
+        "subtitle": "MBAviation Africa is the African branch of MBAviation, dedicated to aviation operational excellence across the continent."
+      },
+      "intro": {
+        "title": "An African entity serving aviation",
+        "p1": "MBAviation Africa is the African branch of MBAviation, dedicated to deploying the group's full expertise across the continent in aviation training, Amadeus solutions, airport operations, business support, digitalization and skills certification.",
+        "p2": "We support African airlines, airports, ground handlers and institutions with solutions adapted to local realities and aligned with international standards.",
+        "p3": "Our team combines aviation expertise, on-the-ground understanding of Africa and digital innovation for concrete, lasting results."
+      },
+      "role": {
+        "label": "Our role",
+        "title": "What we bring to the African aviation ecosystem",
+        "items": {
+          "r1": {
+            "title": "Skills development",
+            "desc": "Certified training and tailored pathways for agents, supervisors and trainers."
+          },
+          "r2": {
+            "title": "Technology integration",
+            "desc": "Deployment and optimization of Amadeus and Altéa solutions across the continent."
+          },
+          "r3": {
+            "title": "Operational excellence",
+            "desc": "Improved passenger, flight, baggage and ground operations processes."
+          },
+          "r4": {
+            "title": "Digital certification",
+            "desc": "Secure, verifiable credentials compliant with regulatory requirements."
+          }
+        }
+      },
+      "expertise": {
+        "label": "Our expertise",
+        "title": "A complete portfolio for the aviation value chain",
+        "intro": "From training to certification, through Amadeus and baggage operations — discover our areas of intervention.",
+        "items": {
+          "training": {
+            "title": "Aviation training",
+            "desc": "Certified programmes adapted to operational teams."
+          },
+          "amadeus": {
+            "title": "Amadeus & Altéa solutions",
+            "desc": "Integration, deployment and upskilling."
+          },
+          "operations": {
+            "title": "Airport operations",
+            "desc": "Ground operations modernisation."
+          },
+          "brs": {
+            "title": "BRS & baggage",
+            "desc": "Reconciliation, traceability and optimisation."
+          },
+          "certification": {
+            "title": "Digital certification",
+            "desc": "Secure and verifiable credentials."
+          },
+          "consulting": {
+            "title": "Consulting & strategy",
+            "desc": "Strategic and operational support."
+          }
+        }
+      },
+      "values": {
+        "label": "Our values",
+        "title": "What guides our daily actions",
+        "items": {
+          "excellence": {
+            "title": "Operational excellence",
+            "desc": "International standards applied rigorously on every mission."
+          },
+          "local": {
+            "title": "Local understanding",
+            "desc": "Adaptation to African realities and each client's context."
+          },
+          "innovation": {
+            "title": "Digital innovation",
+            "desc": "Modern solutions for more performant, connected aviation."
+          },
+          "transfer": {
+            "title": "Knowledge transfer",
+            "desc": "Empowering local teams for lasting results."
+          }
+        }
+      },
+      "cta": {
+        "title": "Discover our expertise in action",
+        "subtitle": "Explore how MBAviation Africa can support your organisation.",
+        "button": "View our expertise",
+        "href": "/expertises"
+      }
+    },
+    "notre-mission": {
+      "metaTitle": "Our mission — MBAviation Africa",
+      "hero": {
+        "label": "About",
+        "title": "Our mission",
+        "subtitle": "Supporting skills development and operational transformation of African aviation."
+      },
+      "statement": "Support African aviation stakeholders in skills development, operational tool integration, process improvement and secure training pathways — in service of a more performant, safer African aviation connected to international standards.",
+      "pillars": {
+        "label": "Our pillars",
+        "title": "How we fulfil our mission",
+        "intro": "Four complementary areas of intervention to address our clients' operational challenges.",
+        "items": {
+          "skills": {
+            "title": "Skills development",
+            "desc": "Certified training, field assessments and progression pathways adapted to each job profile."
+          },
+          "tools": {
+            "title": "Tool integration",
+            "desc": "Amadeus deployment, Altéa CM/FM and digital solutions for complete operational mastery."
+          },
+          "processes": {
+            "title": "Process improvement",
+            "desc": "Optimisation of passenger, flight, baggage and ground flows for greater efficiency."
+          },
+          "certification": {
+            "title": "Secure pathways",
+            "desc": "Digital skills certification and credential traceability for demanding governance."
+          }
+        }
+      },
+      "stakeholders": {
+        "label": "Our clients",
+        "title": "The stakeholders we support",
+        "items": {
+          "airlines": {
+            "title": "Airlines",
+            "desc": "Team upskilling, Amadeus mastery and digital certification."
+          },
+          "airports": {
+            "title": "Airports",
+            "desc": "Operational strengthening, training structuring and ground process improvement."
+          },
+          "handlers": {
+            "title": "Ground handlers",
+            "desc": "Agent and supervisor training on passenger, flight and baggage processes."
+          },
+          "institutions": {
+            "title": "Institutions & training centres",
+            "desc": "Programme co-building, knowledge transfer and certification."
+          }
+        }
+      },
+      "commitment": {
+        "title": "A concrete commitment on the ground",
+        "desc": "Our mission goes beyond training: we stay by our clients' side until measurable results are achieved — punctuality, compliance, passenger satisfaction and team autonomy."
+      },
+      "cta": {
+        "title": "Let's discuss your operational challenges",
+        "subtitle": "Contact our experts to build support adapted to your mission.",
+        "button": "Contact us",
+        "href": "/contact"
+      }
+    },
+    "notre-vision": {
+      "metaTitle": "Our vision — MBAviation Africa",
+      "hero": {
+        "label": "About",
+        "title": "Our vision",
+        "subtitle": "Contributing to an African aviation connected to international standards."
+      },
+      "vision": {
+        "label": "Our ambition",
+        "text": "Contribute to a more skilled, structured, digital African aviation connected to international standards — a sector capable of competing globally while remaining rooted in continental realities."
+      },
+      "ambition": {
+        "label": "The future we are building",
+        "title": "Four dimensions of transformation",
+        "intro": "Our vision translates into concrete progress axes for the African aviation ecosystem.",
+        "items": {
+          "competent": {
+            "title": "More skilled",
+            "desc": "Professionals trained to international standards, autonomous and performant on the ground."
+          },
+          "structured": {
+            "title": "More structured",
+            "desc": "Harmonised processes, solid training programmes and demanding governance."
+          },
+          "digital": {
+            "title": "More digital",
+            "desc": "Modern tools, digital certifications and enhanced traceability."
+          },
+          "connected": {
+            "title": "Connected to the world",
+            "desc": "African aviation integrated into international networks, standards and opportunities."
+          }
+        }
+      },
+      "priorities": {
+        "label": "Strategic priorities",
+        "title": "The levers of our action",
+        "items": {
+          "p1": {
+            "title": "Skills development",
+            "desc": "Invest in training and certification to build teams of excellence."
+          },
+          "p2": {
+            "title": "Digital transformation",
+            "desc": "Accelerate adoption of Amadeus tools and digital certification solutions."
+          },
+          "p3": {
+            "title": "Operational optimisation",
+            "desc": "Improve baggage, turnaround and ground operations processes."
+          },
+          "p4": {
+            "title": "Lasting partnerships",
+            "desc": "Build trust-based relationships with African stakeholders over the long term."
+          },
+          "p5": {
+            "title": "International standards",
+            "desc": "Align every intervention with IATA, Amadeus and regulatory requirements."
+          }
+        }
+      },
+      "future": {
+        "title": "Tomorrow's African aviation",
+        "p1": "We believe in a continent where every airline, airport and handler has the skills and tools to operate at the highest level.",
+        "p2": "MBAviation Africa positions itself as the reference partner to achieve this — with local presence, international expertise and measurable commitment."
+      },
+      "cta": {
+        "title": "Let's build this future together",
+        "subtitle": "Join the stakeholders transforming African aviation with MBAviation Africa.",
+        "button": "Talk to an expert",
+        "href": "/contact"
+      }
+    },
+    "lien-mbaviation": {
+      "metaTitle": "Link with MBAviation — MBAviation Africa",
+      "hero": {
+        "label": "About",
+        "title": "Link with MBAviation",
+        "subtitle": "International expertise, Africa-adapted solutions — the strength of MBAviation Group at the service of the continent."
+      },
+      "intro": {
+        "title": "A strategic and operational connection",
+        "p1": "MBAviation Africa leverages MBAviation expertise to offer African stakeholders solutions adapted to local realities and aligned with international aviation requirements.",
+        "p2": "This connection with MBAviation France and the international group guarantees access to best practices, the most advanced tools and a globally recognised expert network."
+      },
+      "group": {
+        "label": "MBAviation Group",
+        "title": "A solid structure, recognised expertise",
+        "intro": "MBAviation Africa is part of MBAviation Group with a strong operational link to MBAviation France.",
+        "items": {
+          "g1": {
+            "title": "MBAviation France",
+            "desc": "Centre of excellence and technical reference for Amadeus solutions, aviation training and operational support."
+          },
+          "g2": {
+            "title": "MBAviation Africa",
+            "desc": "Continental branch dedicated to local deployment of expertise, with on-the-ground teams in Africa."
+          }
+        }
+      },
+      "benefits": {
+        "label": "What this means for you",
+        "title": "The benefits of our group membership",
+        "items": {
+          "sharedStandards": {
+            "title": "Shared standards",
+            "desc": "Aligned processes and quality frameworks to ensure consistency in every intervention."
+          },
+          "sharedExpertise": {
+            "title": "Shared expertise",
+            "desc": "Access to knowledge, tools and proven methodologies from the group internationally."
+          },
+          "localDelivery": {
+            "title": "Local delivery",
+            "desc": "On-the-ground teams in Africa, close to your operational challenges."
+          },
+          "globalReach": {
+            "title": "International reach",
+            "desc": "A network connecting Africa to international aviation opportunities and markets."
+          }
+        }
+      },
+      "promise": {
+        "title": "African presence, global standards",
+        "desc": "MBAviation Africa combines the best of both worlds: deep knowledge of the African ground and the operational excellence of MBAviation Group. This duality is our strength — and yours."
+      },
+      "cta": {
+        "title": "Benefit from group expertise",
+        "subtitle": "Discover how MBAviation Africa puts the group's strength at the service of your ambitions.",
+        "button": "Discover our solutions",
+        "href": "/solutions"
+      }
+    },
+    "notre-approche-afrique": {
+      "metaTitle": "Our approach in Africa — MBAviation Africa",
+      "hero": {
+        "label": "About",
+        "title": "Our approach in Africa",
+        "subtitle": "Operational excellence, field support and lasting partnerships — adapted to the African context."
+      },
+      "intro": "Our approach combines aviation expertise, field support, digital innovation and adaptation to the African context. We don't deliver generic solutions: we co-build with our clients responses that stand the test of time, on the ground and within their organisations.",
+      "method": {
+        "label": "Our method",
+        "title": "A 4-step approach",
+        "intro": "From understanding your challenges to continuous optimisation, a proven methodology for lasting results.",
+        "steps": {
+          "understand": {
+            "title": "Understand",
+            "desc": "In-depth analysis of your challenges, constraints, processes and operational goals on the ground."
+          },
+          "design": {
+            "title": "Design",
+            "desc": "Co-building solutions adapted to your African context and growth ambitions."
+          },
+          "deploy": {
+            "title": "Deploy",
+            "desc": "On-site implementation with skills transfer, training and team support."
+          },
+          "optimize": {
+            "title": "Optimise",
+            "desc": "Results measurement, continuous adjustments and operational performance improvement."
+          }
+        }
+      },
+      "principles": {
+        "label": "Our principles",
+        "title": "What guides our action in Africa",
+        "items": {
+          "field": {
+            "title": "Field approach",
+            "desc": "We intervene close to your operations, with deep understanding of the local context."
+          },
+          "excellence": {
+            "title": "Operational excellence",
+            "desc": "International standards applied pragmatically and adapted to African realities."
+          },
+          "innovation": {
+            "title": "Digital innovation",
+            "desc": "Modern solutions — Amadeus, BRS, digital certification — to accelerate transformation."
+          },
+          "partnership": {
+            "title": "Lasting partnership",
+            "desc": "Long-term trust-based relationships, not one-off interventions."
+          }
+        }
+      },
+      "regions": {
+        "label": "Our footprint",
+        "title": "Across Africa. Close to you.",
+        "intro": "We operate in key regions to serve our clients where they need us.",
+        "items": {
+          "west": {
+            "title": "West Africa",
+            "desc": "A dynamic region with growing connectivity and aviation demand."
+          },
+          "central": {
+            "title": "Central Africa",
+            "desc": "Tailored solutions for a region rich in potential and strategic importance."
+          },
+          "francophone": {
+            "title": "Francophone Africa",
+            "desc": "Strong presence in French-speaking markets with recognised sector expertise."
+          },
+          "anglophone": {
+            "title": "Anglophone Africa",
+            "desc": "Supporting English-speaking economies through practical, data-driven solutions."
+          }
+        }
+      },
+      "partnership": {
+        "title": "Let's build a lasting partnership",
+        "desc": "Our approach in Africa is based on listening, co-building and long-term commitment. Contact us to discuss how we can support your transformation.",
+        "cta": "Contact us"
+      },
+      "cta": {
+        "title": "Ready to start your project?",
+        "subtitle": "Our experts are ready to build support adapted to your African context.",
+        "button": "Talk to an expert",
+        "href": "/contact"
+      }
+    }
+  },
+  "detailPages": {
+    "common": {
+      "navTitle": "Detail navigation",
+      "back": {
+        "expertises": "Back to expertise",
+        "formations": "Back to training",
+        "solutions": "Back to solutions"
+      },
+      "section": {
+        "expertises": "Expertise",
+        "formations": "Training",
+        "solutions": "Solutions"
+      }
+    },
+    "nav": {
+      "expertises": {
+        "formation-aviation": "Aviation training",
+        "solutions-amadeus": "Amadeus & Altéa solutions",
+        "brs-operations-bagages": "BRS & baggage operations",
+        "certification-digitale": "Digital certification"
+      },
+      "formations": {
+        "altea-customer-management": "Altéa Customer Management",
+        "altea-flight-management": "Altéa Flight Management",
+        "baggage-reconciliation-system": "Baggage Reconciliation System",
+        "amadeus-user-training": "Amadeus user training"
+      },
+      "solutions": {
+        "compagnies-aeriennes": "Airlines",
+        "aeroports": "Airports",
+        "assistants-en-escale": "Ground handlers",
+        "institutions-autorites": "Institutions & authorities",
+        "centres-formation": "Training centers"
+      }
+    },
+    "expertises": {
+      "formation-aviation": {
+        "metaTitle": "Aviation training — MBAviation Africa",
+        "hero": {
+          "label": "Expertise",
+          "title": "Aviation training: design, deliver, certify",
+          "subtitle": "Certified programmes and tailored pathways for agents, supervisors and trainers — adapted to African operational realities and aligned with international standards."
+        },
+        "intro": {
+          "title": "Train to perform on the ground",
+          "p1": "MBAviation Africa designs and delivers high-level aviation training for airlines, airports, ground handlers and institutions across the continent. From needs analysis to digital skills certification, we structure pathways that genuinely transform operational practices.",
+          "p2": "Our programmes cover passenger, flight, baggage and ground operations processes, with field-oriented pedagogy, expert trainers and content adapted to African contexts."
+        },
+        "offers": {
+          "label": "Our offers",
+          "title": "A complete training portfolio",
+          "items": {
+            "o1": {
+              "title": "Altéa & Amadeus certified pathways",
+              "desc": "CM, FM and Amadeus environment modules for complete operational mastery of passenger and flight tools."
+            },
+            "o2": {
+              "title": "Airport operations training",
+              "desc": "Passenger handling, turnaround, baggage and ground coordination for agents and supervisors."
+            },
+            "o3": {
+              "title": "Tailored programmes",
+              "desc": "Co-building pathways adapted to your processes, skill levels and operational constraints."
+            },
+            "o4": {
+              "title": "Digital skills certification",
+              "desc": "Field assessment, secure credentials and skills traceability for demanding governance."
+            }
+          }
+        },
+        "benefits": {
+          "label": "Benefits",
+          "title": "Why choose our training expertise",
+          "items": {
+            "b1": {
+              "title": "International standards",
+              "desc": "MBAviation methodologies and IATA alignment for high-performing, compliant teams."
+            },
+            "b2": {
+              "title": "Measurable operational impact",
+              "desc": "Punctuality gains, reduced incidents and strengthened team autonomy in the field."
+            },
+            "b3": {
+              "title": "Local adaptation",
+              "desc": "Content and practical cases calibrated to African realities and your operational environments."
+            }
+          }
+        },
+        "program": {
+          "label": "Our method",
+          "title": "A 4-step pedagogical approach",
+          "intro": "From needs analysis to certification, a structured approach for lasting skills transfer.",
+          "items": {
+            "p1": {
+              "title": "Assess",
+              "desc": "Diagnosis of team skills, processes and operational objectives."
+            },
+            "p2": {
+              "title": "Design",
+              "desc": "Co-building the learning pathway, materials and adapted delivery formats."
+            },
+            "p3": {
+              "title": "Deliver",
+              "desc": "Led by experts, practical cases and hands-on exercises on your tools and procedures."
+            },
+            "p4": {
+              "title": "Certify",
+              "desc": "Skills assessment and issuance of verifiable digital credentials."
+            }
+          }
+        },
+        "related": {
+          "label": "Also discover",
+          "title": "Complementary training and solutions",
+          "items": {
+            "r1": {
+              "title": "Altéa Customer Management",
+              "href": "/formations/altea-customer-management"
+            },
+            "r2": {
+              "title": "Amadeus & Altéa solutions",
+              "href": "/expertises/solutions-amadeus"
+            },
+            "r3": {
+              "title": "Digital certification",
+              "href": "/expertises/certification-digitale"
+            }
+          }
+        },
+        "cta": {
+          "title": "Let's build your training programme",
+          "subtitle": "Contact our experts for a pathway adapted to your teams and operational challenges.",
+          "button": "Request a training quote",
+          "href": "/contact"
+        }
+      },
+      "solutions-amadeus": {
+        "metaTitle": "Amadeus & Altéa solutions — MBAviation Africa",
+        "hero": {
+          "label": "Expertise",
+          "title": "Amadeus & Altéa solutions: integration and operational excellence",
+          "subtitle": "Deployment, integration and upskilling on Amadeus and Altéa CM/FM environments — for high-performing passenger and flight operations in Africa."
+        },
+        "intro": {
+          "title": "Master Amadeus solutions end to end",
+          "p1": "MBAviation Africa supports airlines and airport stakeholders in integrating, deploying and optimising Amadeus and Altéa solutions. Our expertise covers the full chain: configuration, user training, operational support and continuous improvement.",
+          "p2": "Backed by our operational link with MBAviation France, we bring international best practices adapted to the realities and constraints of the African continent."
+        },
+        "offers": {
+          "label": "Our offers",
+          "title": "Complete Amadeus support",
+          "items": {
+            "o1": {
+              "title": "Altéa integration & deployment",
+              "desc": "CM and FM module implementation, configuration and alignment with your operational processes."
+            },
+            "o2": {
+              "title": "User training",
+              "desc": "Structured pathways for agents, supervisors and support teams on Amadeus environments."
+            },
+            "o3": {
+              "title": "Operational support",
+              "desc": "Field support, incident resolution and turnaround procedure optimisation."
+            },
+            "o4": {
+              "title": "Audit & optimisation",
+              "desc": "Usage analysis, performance lever identification and improvement plans."
+            }
+          }
+        },
+        "benefits": {
+          "label": "Benefits",
+          "title": "The advantages of our Amadeus expertise",
+          "items": {
+            "b1": {
+              "title": "Recognised group expertise",
+              "desc": "Access to MBAviation methodologies and standards, international Amadeus reference."
+            },
+            "b2": {
+              "title": "Reduced incidents",
+              "desc": "Tool and process mastery to limit errors and improve punctuality."
+            },
+            "b3": {
+              "title": "Team autonomy",
+              "desc": "Lasting skills transfer for optimal daily use."
+            }
+          }
+        },
+        "program": {
+          "label": "Our approach",
+          "title": "Amadeus deployment in 4 phases",
+          "intro": "A proven methodology for successful integration and measurable results.",
+          "items": {
+            "p1": {
+              "title": "Scoping & diagnosis",
+              "desc": "Analysis of existing setup, objective definition and adapted deployment plan."
+            },
+            "p2": {
+              "title": "Configuration & integration",
+              "desc": "Altéa setup, system connections and process/tool alignment."
+            },
+            "p3": {
+              "title": "Training & upskilling",
+              "desc": "User pathways, field support and skills validation."
+            },
+            "p4": {
+              "title": "Continuous optimisation",
+              "desc": "Indicator monitoring, adjustments and operational performance improvement."
+            }
+          }
+        },
+        "related": {
+          "label": "Also discover",
+          "title": "Complementary training and expertise",
+          "items": {
+            "r1": {
+              "title": "Altéa Customer Management",
+              "href": "/formations/altea-customer-management"
+            },
+            "r2": {
+              "title": "Altéa Flight Management",
+              "href": "/formations/altea-flight-management"
+            },
+            "r3": {
+              "title": "Airline solutions",
+              "href": "/solutions/compagnies-aeriennes"
+            }
+          }
+        },
+        "cta": {
+          "title": "Accelerate your Amadeus deployment",
+          "subtitle": "Let's discuss your integration challenges and build tailored support together.",
+          "button": "Talk to an Amadeus expert",
+          "href": "/contact"
+        }
+      },
+      "brs-operations-bagages": {
+        "metaTitle": "BRS & baggage operations — MBAviation Africa",
+        "hero": {
+          "label": "Expertise",
+          "title": "BRS & baggage operations: reliability and traceability",
+          "subtitle": "Baggage reconciliation, real-time traceability and process optimisation — to reduce losses, improve passenger experience and strengthen operational compliance."
+        },
+        "intro": {
+          "title": "Master the baggage chain end to end",
+          "p1": "MBAviation Africa supports airlines, airports and ground handlers in implementing and optimising BRS (Baggage Reconciliation System) and baggage processes. Our expertise covers reconciliation, traceability, incident management and continuous improvement.",
+          "p2": "We combine field training, operational consulting and international best practices for robust processes adapted to African realities."
+        },
+        "offers": {
+          "label": "Our offers",
+          "title": "BRS and baggage operations expertise",
+          "items": {
+            "o1": {
+              "title": "BRS audit & diagnosis",
+              "desc": "Analysis of your baggage processes, gap identification and improvement plan."
+            },
+            "o2": {
+              "title": "BRS & reconciliation training",
+              "desc": "Agent and supervisor pathways on reconciliation and traceability processes."
+            },
+            "o3": {
+              "title": "Operational optimisation",
+              "desc": "Flow improvement, loss reduction and strengthened IATA compliance."
+            },
+            "o4": {
+              "title": "Incident support & resilience",
+              "desc": "Missing baggage procedures and operational continuity plans."
+            }
+          }
+        },
+        "benefits": {
+          "label": "Benefits",
+          "title": "Concrete impact on your baggage operations",
+          "items": {
+            "b1": {
+              "title": "Loss reduction",
+              "desc": "Reliable reconciliation processes to limit missing and misrouted baggage."
+            },
+            "b2": {
+              "title": "Passenger trust",
+              "desc": "Enhanced traceability and proactive incident management for improved customer experience."
+            },
+            "b3": {
+              "title": "Strengthened compliance",
+              "desc": "Alignment with IATA standards and baggage regulatory requirements."
+            }
+          }
+        },
+        "program": {
+          "label": "Our method",
+          "title": "BRS optimisation in 4 steps",
+          "intro": "A structured approach for high-performing, sustainable baggage processes.",
+          "items": {
+            "p1": {
+              "title": "Map",
+              "desc": "Analysis of baggage flows, breakpoints and incident causes."
+            },
+            "p2": {
+              "title": "Structure",
+              "desc": "Definition of BRS procedures, roles and operational responsibilities."
+            },
+            "p3": {
+              "title": "Train",
+              "desc": "Team upskilling on reconciliation tools and processes."
+            },
+            "p4": {
+              "title": "Monitor",
+              "desc": "Tracking indicators, regular reviews and continuous improvement."
+            }
+          }
+        },
+        "related": {
+          "label": "Also discover",
+          "title": "Complementary training and solutions",
+          "items": {
+            "r1": {
+              "title": "BRS training",
+              "href": "/formations/baggage-reconciliation-system"
+            },
+            "r2": {
+              "title": "Ground handler solutions",
+              "href": "/solutions/assistants-en-escale"
+            },
+            "r3": {
+              "title": "Airport solutions",
+              "href": "/solutions/aeroports"
+            }
+          }
+        },
+        "cta": {
+          "title": "Optimise your baggage operations",
+          "subtitle": "Let's discuss your BRS challenges and build an action plan adapted to your context.",
+          "button": "Request a BRS audit",
+          "href": "/contact"
+        }
+      },
+      "certification-digitale": {
+        "metaTitle": "Digital certification — MBAviation Africa",
+        "hero": {
+          "label": "Expertise",
+          "title": "Digital certification & skills tokenization",
+          "subtitle": "Secure, verifiable and unforgeable credentials — to simplify compliance, fight document fraud and strengthen skills governance in Africa."
+        },
+        "intro": {
+          "title": "Secure and valorise training pathways",
+          "p1": "MBAviation Africa deploys digital certification and certificate tokenization solutions for aviation stakeholders across the continent. Our systems guarantee traceability, verifiability and integrity of training and skills certificates.",
+          "p2": "From field assessment to blockchain credential issuance, we support airlines, airports, handlers and institutions in structuring demanding, modern certified pathways."
+        },
+        "offers": {
+          "label": "Our offers",
+          "title": "Complete digital certification solutions",
+          "items": {
+            "o1": {
+              "title": "Skills certification",
+              "desc": "Field assessment, competency validation and secure credential issuance."
+            },
+            "o2": {
+              "title": "Blockchain tokenization",
+              "desc": "Unforgeable and verifiable credentials to fight document fraud."
+            },
+            "o3": {
+              "title": "Document governance",
+              "desc": "Traceability, archiving and regulatory compliance of certificates and authorisations."
+            },
+            "o4": {
+              "title": "Tailored certified pathways",
+              "desc": "Structuring training programmes with integrated digital certification."
+            }
+          }
+        },
+        "benefits": {
+          "label": "Benefits",
+          "title": "Why digital certification",
+          "items": {
+            "b1": {
+              "title": "Strengthened compliance",
+              "desc": "Verifiable and traceable credentials to meet regulatory requirements."
+            },
+            "b2": {
+              "title": "Fraud prevention",
+              "desc": "Blockchain tokenization to guarantee certificate authenticity."
+            },
+            "b3": {
+              "title": "Skills valorisation",
+              "desc": "Formalised and portable recognition of achievements for your staff."
+            }
+          }
+        },
+        "program": {
+          "label": "Our approach",
+          "title": "Certification setup in 4 phases",
+          "intro": "A structured deployment for reliable, lasting certified pathways.",
+          "items": {
+            "p1": {
+              "title": "Scoping & requirements",
+              "desc": "Analysis of regulatory needs and competency framework definition."
+            },
+            "p2": {
+              "title": "Pathway structuring",
+              "desc": "Module design, assessment criteria and certification processes."
+            },
+            "p3": {
+              "title": "Deployment & training",
+              "desc": "System implementation and team upskilling."
+            },
+            "p4": {
+              "title": "Issuance & verification",
+              "desc": "Digital credential delivery and verifiability setup."
+            }
+          }
+        },
+        "related": {
+          "label": "Also discover",
+          "title": "Complementary expertise and training",
+          "items": {
+            "r1": {
+              "title": "Aviation training",
+              "href": "/expertises/formation-aviation"
+            },
+            "r2": {
+              "title": "Amadeus user training",
+              "href": "/formations/amadeus-user-training"
+            },
+            "r3": {
+              "title": "Airline solutions",
+              "href": "/solutions/compagnies-aeriennes"
+            }
+          }
+        },
+        "cta": {
+          "title": "Secure your training pathways",
+          "subtitle": "Discover how digital certification can strengthen your skills governance.",
+          "button": "Talk to a certification expert",
+          "href": "/contact"
+        }
+      }
+    },
+    "formations": {
+      "altea-customer-management": {
+        "metaTitle": "Altéa Customer Management training — MBAviation Africa",
+        "hero": {
+          "label": "Training",
+          "title": "Altéa Customer Management: master passenger processes",
+          "subtitle": "Check-in, boarding, passenger management and turnaround procedures — comprehensive training for ground agents and operations teams on Altéa CM."
+        },
+        "intro": {
+          "title": "Operational excellence at the passenger touchpoint",
+          "p1": "This training covers all Altéa Customer Management processes: check-in, passenger record management, boarding, transfers and special procedures. Designed for ground agents and operations teams, it ensures complete operational mastery of Amadeus passenger tools.",
+          "p2": "Adapted to African realities, the training combines theory, practical cases and hands-on exercises for immediate skills transfer in the field."
+        },
+        "offers": {
+          "label": "Content",
+          "title": "Altéa CM modules covered",
+          "items": {
+            "o1": {
+              "title": "Check-in & passenger records",
+              "desc": "Creating, modifying and managing passenger records in Altéa CM."
+            },
+            "o2": {
+              "title": "Boarding",
+              "desc": "Boarding processes, list management and departure procedures."
+            },
+            "o3": {
+              "title": "Transfers & connections",
+              "desc": "Managing connecting passengers and transfer procedures."
+            },
+            "o4": {
+              "title": "Special cases & incidents",
+              "desc": "Managing exceptional situations, no-shows and emergency procedures."
+            }
+          }
+        },
+        "benefits": {
+          "label": "Benefits",
+          "title": "What you gain",
+          "items": {
+            "b1": {
+              "title": "Error reduction",
+              "desc": "Process mastery to limit passenger incidents and delays."
+            },
+            "b2": {
+              "title": "Improved passenger experience",
+              "desc": "Smooth check-in and boarding for enhanced satisfaction."
+            },
+            "b3": {
+              "title": "Operational autonomy",
+              "desc": "Teams capable of handling routine and exceptional situations."
+            }
+          }
+        },
+        "program": {
+          "label": "Programme",
+          "title": "Altéa CM training pathway",
+          "intro": "A structured programme in progressive modules, adaptable on-site or hybrid.",
+          "items": {
+            "p1": {
+              "title": "Altéa CM fundamentals",
+              "desc": "Interface, navigation and key Customer Management concepts."
+            },
+            "p2": {
+              "title": "Check-in processes",
+              "desc": "Check-in, baggage handling and travel documents."
+            },
+            "p3": {
+              "title": "Boarding & operations",
+              "desc": "Boarding, seat management and departure procedures."
+            },
+            "p4": {
+              "title": "Assessment & certification",
+              "desc": "Skills validation and digital credential issuance."
+            }
+          }
+        },
+        "related": {
+          "label": "Complementary training",
+          "title": "Continue your upskilling",
+          "items": {
+            "r1": {
+              "title": "Altéa Flight Management",
+              "href": "/formations/altea-flight-management"
+            },
+            "r2": {
+              "title": "Amadeus solutions",
+              "href": "/expertises/solutions-amadeus"
+            },
+            "r3": {
+              "title": "BRS training",
+              "href": "/formations/baggage-reconciliation-system"
+            }
+          }
+        },
+        "cta": {
+          "title": "Enrol your teams in Altéa CM",
+          "subtitle": "Request a quote or a programme adapted to your headcount and operational constraints.",
+          "button": "Request a quote",
+          "href": "/contact"
+        }
+      },
+      "altea-flight-management": {
+        "metaTitle": "Altéa Flight Management training — MBAviation Africa",
+        "hero": {
+          "label": "Training",
+          "title": "Altéa Flight Management: master flight operations",
+          "subtitle": "Operational coordination, dispatch, flight management and FM procedures — comprehensive training for operations and dispatch teams on Altéa FM."
+        },
+        "intro": {
+          "title": "Operational flight management",
+          "p1": "This training covers Altéa Flight Management processes: flight planning, operational coordination, dispatch, resource management and disruption procedures. It targets operations, dispatch and flight supervision teams.",
+          "p2": "Based on MBAviation standards and adapted to African contexts, the training ensures complete mastery of Amadeus flight tools and processes."
+        },
+        "offers": {
+          "label": "Content",
+          "title": "Altéa FM modules covered",
+          "items": {
+            "o1": {
+              "title": "Planning & scheduling",
+              "desc": "Creating and managing flight schedules in Altéa FM."
+            },
+            "o2": {
+              "title": "Dispatch & coordination",
+              "desc": "Dispatch processes, resource allocation and operational monitoring."
+            },
+            "o3": {
+              "title": "Disruption management",
+              "desc": "Rerouting, delay and exceptional situation procedures."
+            },
+            "o4": {
+              "title": "Reporting & closure",
+              "desc": "Operational reports, flight closure and archiving."
+            }
+          }
+        },
+        "benefits": {
+          "label": "Benefits",
+          "title": "Operational impact",
+          "items": {
+            "b1": {
+              "title": "Enhanced punctuality",
+              "desc": "Process mastery to optimise departures and reduce delays."
+            },
+            "b2": {
+              "title": "Responsiveness to disruptions",
+              "desc": "Teams trained in disruption and exceptional situation management."
+            },
+            "b3": {
+              "title": "Smooth coordination",
+              "desc": "Alignment between dispatch, turnaround and flight operations."
+            }
+          }
+        },
+        "program": {
+          "label": "Programme",
+          "title": "Altéa FM training pathway",
+          "intro": "Progressive modules with practical cases and operational hands-on exercises.",
+          "items": {
+            "p1": {
+              "title": "Altéa FM fundamentals",
+              "desc": "Module architecture, flight flows and key concepts."
+            },
+            "p2": {
+              "title": "Flight operations",
+              "desc": "Planning, dispatch and resource management."
+            },
+            "p3": {
+              "title": "Disruptions & continuity",
+              "desc": "Emergency procedures, rerouting and operational recovery."
+            },
+            "p4": {
+              "title": "Assessment & certification",
+              "desc": "Skills validation and digital credential."
+            }
+          }
+        },
+        "related": {
+          "label": "Complementary training",
+          "title": "Complete your pathway",
+          "items": {
+            "r1": {
+              "title": "Altéa Customer Management",
+              "href": "/formations/altea-customer-management"
+            },
+            "r2": {
+              "title": "Amadeus solutions",
+              "href": "/expertises/solutions-amadeus"
+            },
+            "r3": {
+              "title": "Airline solutions",
+              "href": "/solutions/compagnies-aeriennes"
+            }
+          }
+        },
+        "cta": {
+          "title": "Train your dispatch and operations teams",
+          "subtitle": "Contact us for an Altéa FM programme adapted to your fleet and processes.",
+          "button": "Request a quote",
+          "href": "/contact"
+        }
+      },
+      "baggage-reconciliation-system": {
+        "metaTitle": "BRS training — Baggage Reconciliation System — MBAviation Africa",
+        "hero": {
+          "label": "Training",
+          "title": "Baggage Reconciliation System: master baggage reconciliation",
+          "subtitle": "BRS processes, traceability, reconciliation and compliance — comprehensive training for baggage agents, supervisors and ground operations teams."
+        },
+        "intro": {
+          "title": "Baggage operational excellence",
+          "p1": "This training covers all BRS processes: baggage reconciliation, real-time traceability, incident management and IATA compliance. It targets baggage agents, handlers and ground operations supervisors.",
+          "p2": "Designed for African realities, the training combines theory, practical exercises and field cases for immediate application of BRS best practices."
+        },
+        "offers": {
+          "label": "Content",
+          "title": "BRS modules covered",
+          "items": {
+            "o1": {
+              "title": "BRS principles & reconciliation",
+              "desc": "Baggage reconciliation fundamentals and IATA requirements."
+            },
+            "o2": {
+              "title": "Traceability & tracking",
+              "desc": "Scan processes, real-time tracking and baggage flow management."
+            },
+            "o3": {
+              "title": "Incident management",
+              "desc": "Missing, damaged baggage procedures and search."
+            },
+            "o4": {
+              "title": "Compliance & reporting",
+              "desc": "BRS indicators, reports and compliance audits."
+            }
+          }
+        },
+        "benefits": {
+          "label": "Benefits",
+          "title": "Operational gains",
+          "items": {
+            "b1": {
+              "title": "Loss reduction",
+              "desc": "Reliable processes to limit missing and misrouted baggage."
+            },
+            "b2": {
+              "title": "IATA compliance",
+              "desc": "Respect for standards and baggage regulatory requirements."
+            },
+            "b3": {
+              "title": "Incident responsiveness",
+              "desc": "Teams trained in proactive exceptional situation management."
+            }
+          }
+        },
+        "program": {
+          "label": "Programme",
+          "title": "BRS training pathway",
+          "intro": "Modular training adaptable on-site or in hybrid format.",
+          "items": {
+            "p1": {
+              "title": "BRS introduction",
+              "desc": "Concepts, regulation and operational challenges."
+            },
+            "p2": {
+              "title": "Operational processes",
+              "desc": "Reconciliation, scanning and baggage traceability."
+            },
+            "p3": {
+              "title": "Incidents & resolution",
+              "desc": "Search procedures and claims management."
+            },
+            "p4": {
+              "title": "Assessment & certification",
+              "desc": "Field validation and digital credential."
+            }
+          }
+        },
+        "related": {
+          "label": "Complementary training",
+          "title": "Deepen your skills",
+          "items": {
+            "r1": {
+              "title": "BRS & baggage operations",
+              "href": "/expertises/brs-operations-bagages"
+            },
+            "r2": {
+              "title": "Altéa Customer Management",
+              "href": "/formations/altea-customer-management"
+            },
+            "r3": {
+              "title": "Ground handler solutions",
+              "href": "/solutions/assistants-en-escale"
+            }
+          }
+        },
+        "cta": {
+          "title": "Train your BRS teams",
+          "subtitle": "Request a programme adapted to your sites and baggage volumes.",
+          "button": "Request a BRS quote",
+          "href": "/contact"
+        }
+      },
+      "amadeus-user-training": {
+        "metaTitle": "Amadeus user training — MBAviation Africa",
+        "hero": {
+          "label": "Training",
+          "title": "Amadeus Solutions User Training: master the Amadeus ecosystem",
+          "subtitle": "Complete user training on Amadeus and Altéa environments — passengers, flights, baggage and operations for total operational autonomy."
+        },
+        "intro": {
+          "title": "Amadeus onboarding and upskilling",
+          "p1": "This training covers the use of Amadeus solutions as a whole: navigation, cross-process flows, CM/FM integration and operational best practices. It targets Amadeus users at all levels, from agents to supervisors.",
+          "p2": "Structured by profile and skill level, the training ensures progressive autonomy on Amadeus tools adapted to your organisation."
+        },
+        "offers": {
+          "label": "Content",
+          "title": "Amadeus user pathways",
+          "items": {
+            "o1": {
+              "title": "Amadeus fundamentals",
+              "desc": "Architecture, navigation and cross-cutting Amadeus ecosystem concepts."
+            },
+            "o2": {
+              "title": "Passenger & flight processes",
+              "desc": "Integrated CM/FM use for daily operations."
+            },
+            "o3": {
+              "title": "Baggage operations",
+              "desc": "Baggage processes and BRS integration in the Amadeus environment."
+            },
+            "o4": {
+              "title": "Support & resolution",
+              "desc": "Incident management, escalation and support best practices."
+            }
+          }
+        },
+        "benefits": {
+          "label": "Benefits",
+          "title": "Value for your teams",
+          "items": {
+            "b1": {
+              "title": "User autonomy",
+              "desc": "Reduced support dependency and improved responsiveness."
+            },
+            "b2": {
+              "title": "Optimal use",
+              "desc": "Full exploitation of Amadeus functionality in daily operations."
+            },
+            "b3": {
+              "title": "Error reduction",
+              "desc": "Process mastery to limit operational incidents."
+            }
+          }
+        },
+        "program": {
+          "label": "Programme",
+          "title": "Amadeus User Training pathway",
+          "intro": "Modular programme by level and profile, on-site or hybrid.",
+          "items": {
+            "p1": {
+              "title": "Initiation level",
+              "desc": "Ecosystem discovery and essential processes."
+            },
+            "p2": {
+              "title": "Operational level",
+              "desc": "Daily CM/FM and baggage process mastery."
+            },
+            "p3": {
+              "title": "Advanced level",
+              "desc": "Complex situations, optimisation and level 2 support."
+            },
+            "p4": {
+              "title": "User certification",
+              "desc": "Skills assessment and Amadeus digital credential."
+            }
+          }
+        },
+        "related": {
+          "label": "Complementary training",
+          "title": "Specialise your pathway",
+          "items": {
+            "r1": {
+              "title": "Altéa Customer Management",
+              "href": "/formations/altea-customer-management"
+            },
+            "r2": {
+              "title": "Altéa Flight Management",
+              "href": "/formations/altea-flight-management"
+            },
+            "r3": {
+              "title": "Amadeus solutions",
+              "href": "/expertises/solutions-amadeus"
+            }
+          }
+        },
+        "cta": {
+          "title": "Upskill on Amadeus",
+          "subtitle": "Let's build a user pathway adapted to your profiles and objectives.",
+          "button": "Request a quote",
+          "href": "/formations"
+        }
+      }
+    },
+    "solutions": {
+      "compagnies-aeriennes": {
+        "metaTitle": "Airline solutions — MBAviation Africa",
+        "hero": {
+          "label": "Solution",
+          "title": "Solutions for airlines",
+          "subtitle": "Training, Amadeus, BRS and digital certification — end-to-end support to optimise your passenger, flight and baggage operations in Africa."
+        },
+        "intro": {
+          "title": "Accelerate your airline's operational performance",
+          "p1": "MBAviation Africa supports African airlines in upskilling their teams, deploying Amadeus/Altéa, optimising BRS and digitally certifying training pathways.",
+          "p2": "From initial training to ongoing operational support, we structure solutions adapted to your fleet, routes and regulatory constraints."
+        },
+        "offers": {
+          "label": "Our services",
+          "title": "A complete ecosystem for airlines",
+          "items": {
+            "o1": {
+              "title": "Altéa CM/FM training",
+              "desc": "Certified pathways for agents, dispatch and operations teams."
+            },
+            "o2": {
+              "title": "Amadeus deployment",
+              "desc": "Integration, configuration and user upskilling."
+            },
+            "o3": {
+              "title": "BRS optimisation",
+              "desc": "Baggage reconciliation, traceability and loss reduction."
+            },
+            "o4": {
+              "title": "Digital certification",
+              "desc": "Secure and tokenized credentials for your teams."
+            }
+          }
+        },
+        "benefits": {
+          "label": "Benefits",
+          "title": "Measurable impact for your airline",
+          "items": {
+            "b1": {
+              "title": "Punctuality & reliability",
+              "desc": "Optimised processes for more performant operations."
+            },
+            "b2": {
+              "title": "Strengthened compliance",
+              "desc": "Certified teams and processes aligned with IATA standards."
+            },
+            "b3": {
+              "title": "Cost reduction",
+              "desc": "Fewer incidents, less baggage loss, greater efficiency."
+            }
+          }
+        },
+        "program": {
+          "label": "Our approach",
+          "title": "Airline support in 4 phases",
+          "intro": "A structured methodology for lasting results.",
+          "items": {
+            "p1": {
+              "title": "Diagnosis & scoping",
+              "desc": "Analysis of your operational challenges and priority definition."
+            },
+            "p2": {
+              "title": "Design & deployment",
+              "desc": "Training pathway and Amadeus tool structuring."
+            },
+            "p3": {
+              "title": "Training & upskilling",
+              "desc": "Field deployment and skills transfer."
+            },
+            "p4": {
+              "title": "Monitoring & optimisation",
+              "desc": "Performance indicators and continuous improvement."
+            }
+          }
+        },
+        "related": {
+          "label": "Also discover",
+          "title": "Associated expertise and training",
+          "items": {
+            "r1": {
+              "title": "Amadeus solutions",
+              "href": "/expertises/solutions-amadeus"
+            },
+            "r2": {
+              "title": "Altéa Customer Management",
+              "href": "/formations/altea-customer-management"
+            },
+            "r3": {
+              "title": "Digital certification",
+              "href": "/expertises/certification-digitale"
+            }
+          }
+        },
+        "cta": {
+          "title": "Transform your airline operations",
+          "subtitle": "Let's discuss your challenges and build the solution adapted to your airline.",
+          "button": "Talk to an expert",
+          "href": "/contact"
+        }
+      },
+      "aeroports": {
+        "metaTitle": "Airport solutions — MBAviation Africa",
+        "hero": {
+          "label": "Solution",
+          "title": "Solutions for airports",
+          "subtitle": "Ground operations modernisation, team upskilling and training programme structuring — for high-performing, connected African airports."
+        },
+        "intro": {
+          "title": "Strengthen airport operational excellence",
+          "p1": "MBAviation Africa supports African airports in modernising ground operations, training handler teams and structuring certified pathways adapted to their challenges.",
+          "p2": "From passenger flow management to baggage traceability, we deploy complete solutions to improve traveller experience and operational performance."
+        },
+        "offers": {
+          "label": "Our services",
+          "title": "Complete airport solutions",
+          "items": {
+            "o1": {
+              "title": "Airport operations training",
+              "desc": "Pathways for agents, supervisors and ground teams."
+            },
+            "o2": {
+              "title": "Turnaround & baggage processes",
+              "desc": "BRS optimisation, reconciliation and traceability."
+            },
+            "o3": {
+              "title": "Training digitalisation",
+              "desc": "Digital certification and adapted e-learning pathways."
+            },
+            "o4": {
+              "title": "Consulting & structuring",
+              "desc": "Strategic and operational support for training programmes."
+            }
+          }
+        },
+        "benefits": {
+          "label": "Benefits",
+          "title": "Value for your airport",
+          "items": {
+            "b1": {
+              "title": "Improved passenger experience",
+              "desc": "Optimised flows and smooth processes for travellers."
+            },
+            "b2": {
+              "title": "Operational performance",
+              "desc": "Reduced processing times and incidents."
+            },
+            "b3": {
+              "title": "Strengthened capabilities",
+              "desc": "Teams trained and autonomous on tools and processes."
+            }
+          }
+        },
+        "program": {
+          "label": "Our approach",
+          "title": "Airport support in 4 phases",
+          "intro": "An approach adapted to each platform's specificities.",
+          "items": {
+            "p1": {
+              "title": "Audit & diagnosis",
+              "desc": "Analysis of existing processes and lever identification."
+            },
+            "p2": {
+              "title": "Design & planning",
+              "desc": "Pathway and training programme structuring."
+            },
+            "p3": {
+              "title": "Field deployment",
+              "desc": "Team training and process implementation."
+            },
+            "p4": {
+              "title": "Monitoring & improvement",
+              "desc": "Indicator tracking and continuous optimisation."
+            }
+          }
+        },
+        "related": {
+          "label": "Also discover",
+          "title": "Associated expertise and solutions",
+          "items": {
+            "r1": {
+              "title": "BRS & baggage operations",
+              "href": "/expertises/brs-operations-bagages"
+            },
+            "r2": {
+              "title": "Ground handler solutions",
+              "href": "/solutions/assistants-en-escale"
+            },
+            "r3": {
+              "title": "Aviation training",
+              "href": "/expertises/formation-aviation"
+            }
+          }
+        },
+        "cta": {
+          "title": "Modernise your airport operations",
+          "subtitle": "Contact our experts for support adapted to your platform.",
+          "button": "Talk to an expert",
+          "href": "/contact"
+        }
+      },
+      "assistants-en-escale": {
+        "metaTitle": "Ground handler solutions — MBAviation Africa",
+        "hero": {
+          "label": "Solution",
+          "title": "Solutions for ground handlers",
+          "subtitle": "Agent and supervisor training, BRS, Altéa CM/FM and operational excellence — for high-performing handlers compliant with international standards."
+        },
+        "intro": {
+          "title": "Operational excellence for handlers",
+          "p1": "MBAviation Africa supports ground handlers in training their teams on passenger, flight and baggage processes. Our expertise covers Passenger Handling, BRS, Altéa CM/FM and supervisor upskilling.",
+          "p2": "Adapted to African realities and client airline requirements, our solutions guarantee reliable, punctual and compliant turnaround operations."
+        },
+        "offers": {
+          "label": "Our services",
+          "title": "Complete handler solutions",
+          "items": {
+            "o1": {
+              "title": "Passenger Handling",
+              "desc": "Agent training on check-in, boarding and passenger assistance."
+            },
+            "o2": {
+              "title": "Baggage Operations & BRS",
+              "desc": "Baggage processes, reconciliation and traceability."
+            },
+            "o3": {
+              "title": "Altéa CM & FM",
+              "desc": "Handler training on Amadeus and Altéa tools."
+            },
+            "o4": {
+              "title": "Supervision & assessment",
+              "desc": "Supervisor training and field skills assessment."
+            }
+          }
+        },
+        "benefits": {
+          "label": "Benefits",
+          "title": "Impact for your handler",
+          "items": {
+            "b1": {
+              "title": "Airline compliance",
+              "desc": "Teams trained to your airline clients' standards and procedures."
+            },
+            "b2": {
+              "title": "Incident reduction",
+              "desc": "Mastered processes to limit errors and delays."
+            },
+            "b3": {
+              "title": "Strengthened competitiveness",
+              "desc": "Operational excellence to retain turnaround contracts."
+            }
+          }
+        },
+        "program": {
+          "label": "Our approach",
+          "title": "Handler support in 4 phases",
+          "intro": "A field-oriented, results-driven methodology.",
+          "items": {
+            "p1": {
+              "title": "Needs analysis",
+              "desc": "Skills and turnaround process diagnosis."
+            },
+            "p2": {
+              "title": "Training structuring",
+              "desc": "Pathways adapted to agent and supervisor profiles."
+            },
+            "p3": {
+              "title": "Deployment & training",
+              "desc": "Field delivery and operational hands-on exercises."
+            },
+            "p4": {
+              "title": "Assessment & certification",
+              "desc": "Skills validation and digital credentials."
+            }
+          }
+        },
+        "related": {
+          "label": "Also discover",
+          "title": "Associated training and expertise",
+          "items": {
+            "r1": {
+              "title": "BRS training",
+              "href": "/formations/baggage-reconciliation-system"
+            },
+            "r2": {
+              "title": "Altéa Customer Management",
+              "href": "/formations/altea-customer-management"
+            },
+            "r3": {
+              "title": "BRS & baggage operations",
+              "href": "/expertises/brs-operations-bagages"
+            }
+          }
+        },
+        "cta": {
+          "title": "Strengthen your turnaround excellence",
+          "subtitle": "Let's build a training programme adapted to your teams and contracts.",
+          "button": "Request a quote",
+          "href": "/contact"
+        }
+      },
+      "institutions-autorites": {
+        "metaTitle": "Institutions & authorities solutions — MBAviation Africa",
+        "hero": {
+          "label": "Solution",
+          "title": "Solutions for institutions & authorities",
+          "subtitle": "Compliance, digital certification and skills governance — to structure and secure aviation sector development in Africa."
+        },
+        "intro": {
+          "title": "Supporting institutional transformation",
+          "p1": "MBAviation Africa supports aviation institutions and authorities in Africa in structuring certification systems, skills governance and digitalization of training and assessment pathways.",
+          "p2": "We bring recognised expertise to strengthen regulatory compliance, credential traceability and modernisation of aviation job frameworks."
+        },
+        "offers": {
+          "label": "Our services",
+          "title": "Complete institutional solutions",
+          "items": {
+            "o1": {
+              "title": "Digital certification",
+              "desc": "Secure, verifiable and traceable credentials for training pathways."
+            },
+            "o2": {
+              "title": "Skills frameworks",
+              "desc": "Structuring and alignment with IATA and international standards."
+            },
+            "o3": {
+              "title": "Audit & compliance",
+              "desc": "Regulatory support and evaluation of existing systems."
+            },
+            "o4": {
+              "title": "Digital transformation",
+              "desc": "Digitalization of certification and governance processes."
+            }
+          }
+        },
+        "benefits": {
+          "label": "Benefits",
+          "title": "Value for your institution",
+          "items": {
+            "b1": {
+              "title": "Enhanced compliance",
+              "desc": "Systems aligned with international regulatory requirements."
+            },
+            "b2": {
+              "title": "Full traceability",
+              "desc": "Certification history and verifiable credentials."
+            },
+            "b3": {
+              "title": "Lasting modernisation",
+              "desc": "Digital tools to drive sector skills development."
+            }
+          }
+        },
+        "program": {
+          "label": "Our approach",
+          "title": "Institutional support in 4 phases",
+          "intro": "A methodology adapted to governance and compliance challenges.",
+          "items": {
+            "p1": {
+              "title": "Diagnosis & scoping",
+              "desc": "Analysis of existing systems and regulatory requirements."
+            },
+            "p2": {
+              "title": "Design & structuring",
+              "desc": "Co-building frameworks and certification pathways."
+            },
+            "p3": {
+              "title": "Deployment & training",
+              "desc": "Digital tool implementation and team training."
+            },
+            "p4": {
+              "title": "Monitoring & audit",
+              "desc": "Indicator tracking, audits and continuous improvement."
+            }
+          }
+        },
+        "related": {
+          "label": "Discover also",
+          "title": "Related expertise",
+          "items": {
+            "r1": {
+              "title": "Digital certification",
+              "href": "/expertises/certification-digitale"
+            },
+            "r2": {
+              "title": "Aviation training",
+              "href": "/expertises/formation-aviation"
+            },
+            "r3": {
+              "title": "Training centers",
+              "href": "/solutions/centres-formation"
+            }
+          }
+        },
+        "cta": {
+          "title": "Modernise your institutional systems",
+          "subtitle": "Contact our experts to structure certification and skills governance.",
+          "button": "Talk to an expert",
+          "href": "/contact"
+        }
+      },
+      "centres-formation": {
+        "metaTitle": "Training center solutions — MBAviation Africa",
+        "hero": {
+          "label": "Solution",
+          "title": "Solutions for training centers",
+          "subtitle": "Certified programmes, trainer development and pedagogical deployment — for excellence aviation training centers in Africa."
+        },
+        "intro": {
+          "title": "Strengthening training center capabilities",
+          "p1": "MBAviation Africa partners with aviation training centers to co-build certified programmes, train trainers and deploy learning solutions aligned with MBAviation international standards.",
+          "p2": "From pathway design to digital skills certification, we support your center in developing lasting, recognised capabilities."
+        },
+        "offers": {
+          "label": "Our services",
+          "title": "Solutions for training centers",
+          "items": {
+            "o1": {
+              "title": "Programme co-building",
+              "desc": "Certified Altéa, Amadeus, BRS and aviation operations pathways."
+            },
+            "o2": {
+              "title": "Train-the-trainer (ToT)",
+              "desc": "Pedagogical upskilling for your training teams."
+            },
+            "o3": {
+              "title": "Materials & assessment",
+              "desc": "Training content, practical cases and skills assessment."
+            },
+            "o4": {
+              "title": "Digital certification",
+              "desc": "Secure credentials for your learners and partners."
+            }
+          }
+        },
+        "benefits": {
+          "label": "Benefits",
+          "title": "Value for your center",
+          "items": {
+            "b1": {
+              "title": "Recognised programmes",
+              "desc": "Content aligned with MBAviation and international standards."
+            },
+            "b2": {
+              "title": "Autonomous trainers",
+              "desc": "Pedagogical teams trained and certified to deliver your pathways."
+            },
+            "b3": {
+              "title": "Enhanced attractiveness",
+              "desc": "Differentiating certified offer for your clients and partners."
+            }
+          }
+        },
+        "program": {
+          "label": "Our approach",
+          "title": "Training center partnership in 4 phases",
+          "intro": "Complete support from design to deployment.",
+          "items": {
+            "p1": {
+              "title": "Analysis & scoping",
+              "desc": "Capacity diagnosis and pedagogical objective definition."
+            },
+            "p2": {
+              "title": "Pedagogical design",
+              "desc": "Co-building programmes, materials and assessment grids."
+            },
+            "p3": {
+              "title": "ToT training & deployment",
+              "desc": "Trainer development and launch of first sessions."
+            },
+            "p4": {
+              "title": "Certification & follow-up",
+              "desc": "Digital credentials and continuous pathway improvement."
+            }
+          }
+        },
+        "related": {
+          "label": "Discover also",
+          "title": "Related training and expertise",
+          "items": {
+            "r1": {
+              "title": "Training catalogue",
+              "href": "/formations"
+            },
+            "r2": {
+              "title": "Aviation training expertise",
+              "href": "/expertises/formation-aviation"
+            },
+            "r3": {
+              "title": "Digital certification",
+              "href": "/expertises/certification-digitale"
+            }
+          }
+        },
+        "cta": {
+          "title": "Develop your center's excellence",
+          "subtitle": "Let's build certified programmes adapted to your ambitions together.",
+          "button": "Request a quote",
+          "href": "/contact"
+        }
+      }
+    }
+  },
+  "useCasePages": {
+    "common": {
+      "navTitle": "Use case navigation",
+      "back": "Back to use cases",
+      "section": "Use cases"
+    },
+    "nav": {
+      "brs": "BRS system implementation",
+      "operations-aeroportuaires": "Airport operations",
+      "certification-numerique": "Digital certification",
+      "renforcement-competences": "Skills development"
+    },
+    "brs": {
+      "metaTitle": "BRS use case — MBAviation Africa",
+      "hero": {
+        "tag": "BRS",
+        "title": "BRS system implementation",
+        "client": "African airline — regional turnaround",
+        "subtitle": "Baggage reconciliation system deployment to reduce losses, improve traceability and strengthen operational compliance."
+      },
+      "context": {
+        "label": "Context",
+        "title": "Baggage processes to be secured",
+        "p1": "Facing rising passenger traffic and traceability requirements, an African airline needed to structure BRS processes and reduce baggage incidents during turnaround.",
+        "p2": "Teams lacked harmonisation on reconciliation procedures and demonstrating compliance with international standards was difficult."
+      },
+      "solution": {
+        "label": "Our solution",
+        "title": "Complete BRS deployment",
+        "intro": "MBAviation Africa supported the airline from initial audit to team upskilling.",
+        "items": {
+          "o1": {
+            "title": "Audit & mapping",
+            "desc": "Baggage flow analysis and breakpoint identification."
+          },
+          "o2": {
+            "title": "BRS deployment",
+            "desc": "Configuration, integration and system go-live."
+          },
+          "o3": {
+            "title": "Field training",
+            "desc": "Agent and supervisor pathways on reconciliation and traceability."
+          },
+          "o4": {
+            "title": "Monitoring & optimisation",
+            "desc": "Performance indicators and continuous adjustments."
+          }
+        }
+      },
+      "results": {
+        "label": "Results",
+        "title": "Measurable impact",
+        "stats": {
+          "s1": {
+            "value": "-35%",
+            "label": "Baggage incidents"
+          },
+          "s2": {
+            "value": "100%",
+            "label": "Compliant traceability"
+          },
+          "s3": {
+            "value": "+120",
+            "label": "Agents trained"
+          },
+          "s4": {
+            "value": "-18%",
+            "label": "Processing time"
+          }
+        }
+      },
+      "approach": {
+        "label": "Our approach",
+        "title": "4 key project steps",
+        "items": {
+          "p1": {
+            "title": "Diagnosis",
+            "desc": "Analysis of existing processes and operational constraints."
+          },
+          "p2": {
+            "title": "Design",
+            "desc": "BRS system and training plan definition."
+          },
+          "p3": {
+            "title": "Deployment",
+            "desc": "Go-live and on-the-ground team support."
+          },
+          "p4": {
+            "title": "Consolidation",
+            "desc": "Skills assessment and procedure optimisation."
+          }
+        }
+      },
+      "related": {
+        "label": "Learn more",
+        "title": "Related expertise",
+        "items": {
+          "r1": {
+            "title": "BRS expertise",
+            "href": "/expertises/brs-operations-bagages"
+          },
+          "r2": {
+            "title": "BRS training",
+            "href": "/formations/baggage-reconciliation-system"
+          },
+          "r3": {
+            "title": "Handler solutions",
+            "href": "/solutions/assistants-en-escale"
+          }
+        }
+      },
+      "cta": {
+        "title": "Similar BRS project?",
+        "subtitle": "Contact our experts to assess your baggage processes.",
+        "button": "Talk to an expert",
+        "href": "/contact"
+      }
+    },
+    "operations-aeroportuaires": {
+      "metaTitle": "Airport operations use case — MBAviation Africa",
+      "hero": {
+        "tag": "Airport",
+        "title": "Airport operations optimisation",
+        "client": "Airport platform — West Africa",
+        "subtitle": "Ground operations modernisation, team training and improved flight punctuality."
+      },
+      "context": {
+        "label": "Context",
+        "title": "Modernising ground operations",
+        "p1": "A growing airport needed to improve turnaround processes, reduce delays and structure upskilling for ground teams.",
+        "p2": "Passenger and baggage flows required procedure harmonisation and stronger coordination between turnaround stakeholders."
+      },
+      "solution": {
+        "label": "Our solution",
+        "title": "Complete operational support",
+        "intro": "From process audit to team training, a structured deployment for lasting gains.",
+        "items": {
+          "o1": {
+            "title": "Operational audit",
+            "desc": "Passenger, flight and baggage flow analysis."
+          },
+          "o2": {
+            "title": "Process optimisation",
+            "desc": "Turnaround procedure and key point redesign."
+          },
+          "o3": {
+            "title": "Team training",
+            "desc": "Agent and supervisor upskilling."
+          },
+          "o4": {
+            "title": "Performance monitoring",
+            "desc": "Punctuality indicators and dashboards."
+          }
+        }
+      },
+      "results": {
+        "label": "Results",
+        "title": "Measurable impact",
+        "stats": {
+          "s1": {
+            "value": "+18%",
+            "label": "Punctuality"
+          },
+          "s2": {
+            "value": "-22%",
+            "label": "Processing time"
+          },
+          "s3": {
+            "value": "+120",
+            "label": "Teams trained"
+          },
+          "s4": {
+            "value": "100%",
+            "label": "Enhanced compliance"
+          }
+        }
+      },
+      "approach": {
+        "label": "Our approach",
+        "title": "4 project phases",
+        "items": {
+          "p1": {
+            "title": "Understand",
+            "desc": "Field immersion and operational constraint analysis."
+          },
+          "p2": {
+            "title": "Design",
+            "desc": "Co-building optimisation and training plan."
+          },
+          "p3": {
+            "title": "Deploy",
+            "desc": "On-site implementation and skills transfer."
+          },
+          "p4": {
+            "title": "Optimise",
+            "desc": "Results measurement and continuous improvement."
+          }
+        }
+      },
+      "related": {
+        "label": "Learn more",
+        "title": "Related solutions",
+        "items": {
+          "r1": {
+            "title": "Airport solutions",
+            "href": "/solutions/aeroports"
+          },
+          "r2": {
+            "title": "Airport operations",
+            "href": "/expertises/brs-operations-bagages"
+          },
+          "r3": {
+            "title": "Training",
+            "href": "/formations"
+          }
+        }
+      },
+      "cta": {
+        "title": "Optimise your airport operations",
+        "subtitle": "Let's discuss your ground performance challenges.",
+        "button": "Contact us",
+        "href": "/contact"
+      }
+    },
+    "certification-numerique": {
+      "metaTitle": "Digital certification use case — MBAviation Africa",
+      "hero": {
+        "tag": "Certification",
+        "title": "Training certificate digitalisation",
+        "client": "Gambia International Airlines — Banjul, The Gambia",
+        "subtitle": "First delivery of verifiable digital training credentials via QR code and blockchain for staff trained on Altéa CM & FM."
+      },
+      "context": {
+        "label": "Context",
+        "title": "Securing and verifying certifications",
+        "p1": "At Banjul airport, MBAviation issued digital certificates to Gambia International Airlines employees trained on Altéa Customer Management and Flight Management.",
+        "p2": "This proof of concept with Kepler Aviation aims to strengthen traceability and instant verification of professional certifications in the African aviation sector."
+      },
+      "solution": {
+        "label": "Our solution",
+        "title": "Secure digital certification",
+        "intro": "A complete system combining training, digital credentials and blockchain verification.",
+        "items": {
+          "o1": {
+            "title": "Altéa CM/FM training",
+            "desc": "Certified pathways for GIA operational teams."
+          },
+          "o2": {
+            "title": "QR code credentials",
+            "desc": "Certificates instantly verifiable by scan."
+          },
+          "o3": {
+            "title": "AeroCert blockchain",
+            "desc": "Digital fingerprint ensuring document integrity."
+          },
+          "o4": {
+            "title": "Governance",
+            "desc": "Traceability for employers, trainers and authorities."
+          }
+        }
+      },
+      "results": {
+        "label": "Results",
+        "title": "Pilot project impact",
+        "stats": {
+          "s1": {
+            "value": "100%",
+            "label": "Instant verification"
+          },
+          "s2": {
+            "value": "0",
+            "label": "Personal data on blockchain"
+          },
+          "s3": {
+            "value": "1st",
+            "label": "West Africa certification PoC"
+          },
+          "s4": {
+            "value": "2018→",
+            "label": "Lasting GIA partnership"
+          }
+        }
+      },
+      "approach": {
+        "label": "Our approach",
+        "title": "From proof of concept to deployment",
+        "items": {
+          "p1": {
+            "title": "Training",
+            "desc": "Altéa CM and FM modules for GIA teams."
+          },
+          "p2": {
+            "title": "Digitalisation",
+            "desc": "Generation of secure digital credentials."
+          },
+          "p3": {
+            "title": "Validation",
+            "desc": "Remote verification demonstration."
+          },
+          "p4": {
+            "title": "Scale",
+            "desc": "Replicable model for other African airlines."
+          }
+        }
+      },
+      "related": {
+        "label": "Learn more",
+        "title": "Go further",
+        "items": {
+          "r1": {
+            "title": "Full Banjul article",
+            "href": "/actualites/banjul-certificats-numeriques-gia"
+          },
+          "r2": {
+            "title": "Digital certification",
+            "href": "/expertises/certification-digitale"
+          },
+          "r3": {
+            "title": "Airline solutions",
+            "href": "/solutions/compagnies-aeriennes"
+          }
+        }
+      },
+      "cta": {
+        "title": "Digitalise your certifications",
+        "subtitle": "Discover how to secure your training pathways.",
+        "button": "Talk to an expert",
+        "href": "/contact"
+      }
+    },
+    "renforcement-competences": {
+      "metaTitle": "Skills development use case — MBAviation Africa",
+      "hero": {
+        "tag": "Training",
+        "title": "Operational skills development",
+        "client": "African aviation stakeholder — multi-site",
+        "subtitle": "Structured upskilling programme on Altéa, Amadeus and ground operations for teams across multiple sites."
+      },
+      "context": {
+        "label": "Context",
+        "title": "Harmonising skills across sites",
+        "p1": "An aviation stakeholder needed to align operational practices across multiple turnarounds, with heterogeneous skill levels and demanding international standards.",
+        "p2": "The challenge: structure a certified pathway, train internal trainers and guarantee skills traceability."
+      },
+      "solution": {
+        "label": "Our solution",
+        "title": "Upskilling programme",
+        "intro": "Complete training, assessment and digital certification system.",
+        "items": {
+          "o1": {
+            "title": "Skills diagnosis",
+            "desc": "Level assessment and gap mapping."
+          },
+          "o2": {
+            "title": "Certified pathways",
+            "desc": "Altéa CM/FM, Amadeus and ground operations modules."
+          },
+          "o3": {
+            "title": "Train-the-trainer",
+            "desc": "ToT to empower internal teams."
+          },
+          "o4": {
+            "title": "Digital certification",
+            "desc": "Verifiable credentials for each learner."
+          }
+        }
+      },
+      "results": {
+        "label": "Results",
+        "title": "Measurable impact",
+        "stats": {
+          "s1": {
+            "value": "+200",
+            "label": "Professionals trained"
+          },
+          "s2": {
+            "value": "15",
+            "label": "Certified trainers"
+          },
+          "s3": {
+            "value": "4",
+            "label": "Sites covered"
+          },
+          "s4": {
+            "value": "+25%",
+            "label": "Operational autonomy"
+          }
+        }
+      },
+      "approach": {
+        "label": "Our approach",
+        "title": "Deployment methodology",
+        "items": {
+          "p1": {
+            "title": "Assess",
+            "desc": "Skills and needs diagnosis per site."
+          },
+          "p2": {
+            "title": "Structure",
+            "desc": "Co-building catalogue and assessment grids."
+          },
+          "p3": {
+            "title": "Train",
+            "desc": "On-site and remote sessions, field practical cases."
+          },
+          "p4": {
+            "title": "Certify",
+            "desc": "Skills assessment and digital credential issuance."
+          }
+        }
+      },
+      "related": {
+        "label": "Learn more",
+        "title": "Related training",
+        "items": {
+          "r1": {
+            "title": "Training catalogue",
+            "href": "/formations"
+          },
+          "r2": {
+            "title": "Training expertise",
+            "href": "/expertises/formation-aviation"
+          },
+          "r3": {
+            "title": "Training centers",
+            "href": "/solutions/centres-formation"
+          }
+        }
+      },
+      "cta": {
+        "title": "Upskill your teams",
+        "subtitle": "Let's build a programme adapted to your sites and goals.",
+        "button": "Request a quote",
+        "href": "/contact"
+      }
+    }
+  }
+}
